@@ -398,14 +398,14 @@
         }
         .heading{
             color: #082036;
-            padding-top:30px;
+            padding-top: 80px;
             padding-bottom:30px;
         }
 
         .box1{
             width:100%;
             max-width:1200px;
-            margin:0 auto;
+            margin: 30px auto;
             padding:20px 24px 0;
             line-height:1.5;
             font-size:20px;

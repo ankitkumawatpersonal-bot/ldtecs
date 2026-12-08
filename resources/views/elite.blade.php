@@ -152,7 +152,8 @@
             align-items: center;
             justify-content: center;
             gap: 18px;
-            width:100%;
+            width: 100%;
+            margin-top: 50px;
             padding: 20px 24px 24px;
             text-align: center;
         }
@@ -402,7 +403,7 @@
 
         .page1{
             width:100%;
-            min-height:100vh;
+            min-height:90vh;
             display:flex;
             flex-direction:column;
             align-items:center;
@@ -416,25 +417,25 @@
             display:flex;
             justify-content:center;
             padding:0 24px;
-            margin-top:50px;
+            margin-top:80px;
         }
         .page2{
             width:100%;
-            min-height:100vh;
+            min-height:90vh;
             background: #ffffff;
         }
 
         .box1{
             width:100%;
             max-width:1200px;
-            margin:0 auto;
+            margin: 20px auto;
             padding:20px 24px 0;
             line-height:1.5;
             font-size:20px;
             display:grid;
             grid-template-columns:repeat(2, minmax(0, 1fr));
             align-items:center;
-            gap:40px;
+            gap: 40px;
             text-align:left;
         }
 
@@ -538,7 +539,7 @@
         }
         
         .page-title{
-            padding-top:50px;
+            padding-top:80px;
             font-weight:400;
             font-size:20px;
         }
@@ -845,6 +846,7 @@
             gap:clamp(24px, 4vw, 48px);
             text-align:left;
             line-height:2;
+            margin-top: 30px;
             /* letter-spacing:2px; */
             font-weight:500;
             display:flex;

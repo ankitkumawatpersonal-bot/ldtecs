@@ -159,6 +159,7 @@
             justify-content: center;
             gap: 18px;
             width:100%;
+            margin-top: 80px;
             padding: 20px 24px 24px;
             text-align: center;
         }
@@ -414,7 +415,7 @@
 
         .page1{
             width:100%;
-            min-height:100vh;
+            min-height: 90vh;
             display:flex;
             flex-direction:column;
             align-items:center;
@@ -428,12 +429,12 @@
             display:flex;
             justify-content:center;
             padding:0 24px;
-            margin-top:50px;
+            margin-top: 80px;
         }
         .page2{
             width:100%;
-            min-height:100vh;
-            background:#ffffff;
+            min-height: 90vh;
+            background: #ffffff;
         }
 
         .description {
@@ -445,7 +446,7 @@
         .box1{
             width:100%;
             max-width:1200px;
-            margin:0 auto;
+            margin: 20px auto;
             padding:20px 24px 0;
             line-height:1.5;
             font-size:20px;
@@ -554,7 +555,7 @@
         }
         
         .page-title{
-            padding-top:50px;
+            padding-top: 80px;
             font-weight:400;
             font-size:20px;
         }
@@ -868,6 +869,7 @@
             text-align:left;
             line-height:2;
             /* letter-spacing:2px; */
+            margin-top: 30px;
             font-weight:500;
             display:flex;
             flex-wrap:wrap;
@@ -907,7 +909,7 @@
             max-width:none;
             min-height:0;
             padding:0;
-            margin:0;
+            margin-top : 20px;
             display: flex;
             flex-direction: column;
             align-items: stretch;
@@ -1965,28 +1967,28 @@
         <nav class="navbar" id="navbar">
             <a href="/">Home</a>
             <div class="product-menu">
-            <a href="#our-products" class="active">
-                Products <i class="fa-solid fa-chevron-down"></i>
-            </a>
+                <a href="#our-products" class="active">
+                    Products <i class="fa-solid fa-chevron-down"></i>
+                </a>
 
-            <div class="product-popup">
-                <div class="diamond-menu">
-                    <div class="active">
-                        <button type="button" class="diamond-btn">
-                            Labgrown Diamond Detectors
-                            <i class="fa-solid fa-chevron-right"></i>
-                        </button>
-                    </div>
+                <div class="product-popup">
+                    <div class="diamond-menu">
+                        <div class="active">
+                            <button type="button" class="diamond-btn">
+                                Labgrown Diamond Detectors
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </button>
+                        </div>
 
-                    <div class="diamond-side-popup">
-                        <a href="/elite">CLASSIFIER ELITE</a>
-                        <a href="/lite">CLASSIFIER LITE</a>
-                        <a href="/nano" class="active">CLASSIFIER NANO</a>
+                        <div class="diamond-side-popup">
+                            <a href="/elite">CLASSIFIER ELITE</a>
+                            <a href="/lite">CLASSIFIER LITE</a>
+                            <a href="/nano" class="active">CLASSIFIER NANO</a>
+                        </div>
                     </div>
                 </div>
             </div>
-            </div>
-            </div>
+
             <div class="product-menu1">
                 <a href="#services" class="product-link">Services <i class="fa-solid fa-chevron-down"></i></a>
                 <div class="product-popup1">

@@ -2007,6 +2007,7 @@
                 transform: none;
                 width: 100%;
                 max-width: 100%;
+                height: auto;
                 margin-top: 8px;
                 box-shadow: none;
                 border: 1px solid #e5e5e5;
@@ -2015,25 +2016,49 @@
             }
 
             .diamond-btn {
+                width: 100%;
                 padding: 15px 16px;
                 font-size: 15px;
+                background: rgba(255, 255, 255, .06);
+                color: #ffffff;
+                border: 1px solid rgba(255, 255, 255, .12);
+                border-radius: 8px;
             }
 
-            /* Mobile: submenu opens below Diamond Detectors */
+            .diamond-btn:hover,
+            .diamond-btn.active {
+                background: #173237;
+                color: #ffffff;
+            }
+
+            /* Mobile: submenu opens directly below Labgrown Diamond Detectors */
             .diamond-side-popup {
                 position: static;
-                width: auto;
-                margin: 0 10px 10px;
-                padding: 4px;
+                width: 100%;
+                margin: 8px 0 10px;
+                padding: 4px 8px;
                 box-shadow: none;
+                border: 0;
                 border-radius: 6px;
-                background: #f8f9f9;
+                background: transparent;
                 box-sizing: border-box;
             }
 
+            .diamond-side-popup.show {
+                display: block;
+            }
+
             .diamond-side-popup a {
+                display: block;
+                width: 100%;
+                margin: 7px 0;
                 padding: 14px 12px;
                 font-size: 13px;
+                text-align: center;
+                color: #191b19;
+                background: #ffffff;
+                border: 0;
+                border-radius: 8px;
             }
 
             .diamond-btn.active i {
@@ -2849,20 +2874,6 @@
                     }
                 });
             }
-        });
-
-        document.querySelectorAll('.diamond-btn').forEach(button => {
-
-            button.addEventListener('click', function () {
-
-                const popup = this.nextElementSibling;
-
-                popup.classList.toggle('show');
-
-                this.classList.toggle('active');
-
-            });
-
         });
 
     </script>

@@ -159,6 +159,7 @@
             justify-content: center;
             gap: 18px;
             width:100%;
+            margin-top: 50px;
             padding: 20px 24px 24px;
             text-align: center;
         }
@@ -419,8 +420,8 @@
         }
 
         .page1{
-            width:100%;
-            min-height:100vh;
+            width: 100%;
+            min-height: 90vh;
             display:flex;
             flex-direction:column;
             align-items:center;
@@ -434,11 +435,11 @@
             display:flex;
             justify-content:center;
             padding:0 24px;
-            margin-top:50px;
+            margin-top:80px;
         }
         .page2{
             width:100%;
-            min-height:100vh;
+            min-height: 90vh;
             background: #ffffff;
         }
 
@@ -560,7 +561,7 @@
         }
         
         .page-title{
-            padding-top:50px;
+            padding-top: 90px;
             font-weight:400;
             font-size:20px;
         }
@@ -903,22 +904,26 @@
             flex-wrap:wrap;
             align-items:flex-start;
         }
+
         .specifications{
             flex:1 1 400px;
             min-width:0;
         }
+
         .software{
             flex:1 1 400px;
             min-width:0;
         }
+
         .paragraph2{
             padding-left:20px;
-            padding-top:20px;
+            padding-top:40px;
             text-align:left;
             font-size:18px;
             font-weight:400;
             font-family: Microsoft Sans Serif;
         }
+
         .paragraph2{
             padding-left:20px;
             padding-top:20px;
@@ -937,7 +942,7 @@
             max-width:none;
             min-height:0;
             padding:0;
-            margin:0;
+            margin-top : 20px;
             display: flex;
             flex-direction: column;
             align-items: stretch;
@@ -2374,17 +2379,17 @@
                     <h1> Software Features </h1>
                 </div>
                 <div class="product-card8">
-                <div class="paragraph2">
-                    <p id="software"><i class="fa-solid fa-circle-arrow-right"></i> <b>16 MP Auto-Focus Camera</b> for High-Resolution diamond images</p>
-                    <p id="softwar"><i class="fa-solid fa-circle-arrow-right"></i> <b>20X+ Zoom capability</b> for microscopic clarity </p>
-                    <p id="softwa"><i class="fa-solid fa-circle-arrow-right"></i> <b>256GB Local Storage</b> for offline record keeping </p>
-                    <p id="softw"><i class="fa-solid fa-circle-arrow-right"></i> <b>15GB Cloud Storage (Free)</b> with upgradable options </p>
-                    <p id="soft"><i class="fa-solid fa-circle-arrow-right"></i> <b>Email Sharing</b> of records and reports </p>
-                    <p id="sof"><i class="fa-solid fa-circle-arrow-right"></i> <b>Custom Theme Report Generation</b> of result </p>
-                    <p id="fe"><i class="fa-solid fa-circle-arrow-right"></i> <b>QR Code Generation</b> for linking to uploaded report URL </p>
-                    <p id="feat"><i class="fa-solid fa-circle-arrow-right"></i> <b>Auto-Save Records</b> with minimal manual steps</p>
-                    <p id="featu"><i class="fa-solid fa-circle-arrow-right"></i> <b>Auto-Delete Old Records</b> to manage storage efficiently</p>
-                </div>
+                    <div class="paragraph2">
+                        <p id="software"><i class="fa-solid fa-circle-arrow-right"></i> <b>16 MP Auto-Focus Camera</b> for High-Resolution diamond images</p>
+                        <p id="softwar"><i class="fa-solid fa-circle-arrow-right"></i> <b>20X+ Zoom capability</b> for microscopic clarity </p>
+                        <p id="softwa"><i class="fa-solid fa-circle-arrow-right"></i> <b>256GB Local Storage</b> for offline record keeping </p>
+                        <p id="softw"><i class="fa-solid fa-circle-arrow-right"></i> <b>15GB Cloud Storage (Free)</b> with upgradable options </p>
+                        <p id="soft"><i class="fa-solid fa-circle-arrow-right"></i> <b>Email Sharing</b> of records and reports </p>
+                        <p id="sof"><i class="fa-solid fa-circle-arrow-right"></i> <b>Custom Theme Report Generation</b> of result </p>
+                        <p id="fe"><i class="fa-solid fa-circle-arrow-right"></i> <b>QR Code Generation</b> for linking to uploaded report URL </p>
+                        <p id="feat"><i class="fa-solid fa-circle-arrow-right"></i> <b>Auto-Save Records</b> with minimal manual steps</p>
+                        <p id="featu"><i class="fa-solid fa-circle-arrow-right"></i> <b>Auto-Delete Old Records</b> to manage storage efficiently</p>
+                    </div>
                 </div>
             </div>
         </div>

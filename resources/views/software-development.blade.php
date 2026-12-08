@@ -398,7 +398,7 @@
         }
         .heading{
             color: #082036;
-            padding-top:30px;
+            padding-top: 80px;
             padding-bottom:30px;
         }
 

@@ -406,13 +406,13 @@
         }
         .heading{
             color: #082036;
-            padding-top:30px;
+            padding-top: 80px;
         }
 
         .box1{
             width:100%;
             max-width:1200px;
-            margin:0 auto;
+            margin: 30px auto;
             padding:20px 24px 0;
             line-height:1.5;
             font-size:20px;
@@ -483,7 +483,7 @@
 
         .page2 {
             width: 100%;
-            min-height: 100vh;
+            min-height: 90vh;
             padding: 50px 35px 50px;
             background-color: #fff;
 
