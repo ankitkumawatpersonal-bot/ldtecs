@@ -1794,10 +1794,6 @@
                 <p>
                     Surat, Gujarat, India
                 </p>
-
-                <!-- <p>
-                    phone : +91 90337 93379
-                </p> -->
             </div>
 
             <!-- Quick Links -->
@@ -1822,7 +1818,7 @@
 
                 <h4>SALES INQUIRY</h4>
                 <p>
-                    Phone : +91 90540 05433<br>
+                    Phone : +91 9033793379<br>
                     Email : info@ldtecs.com
                 </p>
 

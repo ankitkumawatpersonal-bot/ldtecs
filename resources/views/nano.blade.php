@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <!-- NANO PAGE -->
 <title>LDTECS | CLASSIFIER Nano | Compact Diamond Detection</title>
 <meta name="description" content="Learn about the LDTECS CLASSIFIER Nano, a compact wireless diamond detection solution.">
@@ -1949,6 +1949,471 @@
             }
         }
 
+    
+
+        /* =========================================================
+           RESPONSIVE OVERRIDES – DESKTOP, LAPTOP, TABLET & MOBILE
+           Keeps browser zoom and mobile pinch-to-zoom enabled.
+        ========================================================= */
+
+        html {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: clip;
+            -webkit-text-size-adjust: 100%;
+            text-size-adjust: 100%;
+            scroll-behavior: smooth;
+            touch-action: pan-x pan-y pinch-zoom;
+        }
+
+        body {
+            width: 100%;
+            max-width: 100%;
+            min-width: 0;
+            overflow-x: clip;
+            touch-action: pan-x pan-y pinch-zoom;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
+        img, video, iframe, svg {
+            max-width: 100%;
+        }
+
+        img {
+            height: auto;
+        }
+
+        p, h1, h2, h3, h4, h5, h6, a, td, th, span {
+            overflow-wrap: anywhere;
+        }
+
+        .page, .page1, .page2, .page3, .page4, .page5, .page6,
+        .hero, .hero1, .hero-image, .footer, .footer-container {
+            min-width: 0;
+            max-width: 100%;
+        }
+
+        .header {
+            width: 100%;
+            max-width: 100%;
+        }
+
+        .navbar {
+            min-width: 0;
+        }
+
+        .hero-img {
+            max-width: 100%;
+            object-fit: cover;
+        }
+
+        .box1 {
+            width: min(100% - 32px, 1200px);
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .all, .alll, .holder, .display {
+            width: min(100% - 32px, 1150px);
+            padding-left: 0;
+            padding-right: 0;
+        }
+
+        .feature {
+            width: 100%;
+            min-width: 0;
+        }
+
+        .specifications, .software {
+            min-width: 0;
+            max-width: 100%;
+        }
+
+        .technical {
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+        }
+
+        .page6 .table {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .page6 table {
+            width: 100%;
+            max-width: 100%;
+            margin-left: 0;
+        }
+
+        .contact-overlay {
+            overflow-y: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .contact-box {
+            width: min(100%, 450px);
+            max-height: calc(100dvh - 32px);
+            overflow-y: auto;
+        }
+
+        .floating-whatsapp {
+            position: fixed;
+            right: max(100px, env(safe-area-inset-right));
+            bottom: max(20px, env(safe-area-inset-bottom));
+            width: clamp(48px, 4.2vw, 60px);
+            height: clamp(48px, 4.2vw, 60px);
+            font-size: clamp(27px, 3vw, 38px);
+            z-index: 9998;
+            touch-action: manipulation;
+        }
+
+        /* Common chatbot launcher/widget selectors, in case the included
+           partial uses one of these common naming conventions. */
+        #chatbot, .chatbot, .chatbot-container, .chatbot-widget,
+        .chatbot-wrapper, .chat-widget, .chat-widget-container,
+        .chatbot-box {
+            max-width: min( min(100vw - 24px, 380px), 100%);
+        }
+
+        #chatbot-button, #chatbot-toggle, #chatbot-launcher,
+        .chatbot-button, .chatbot-toggle, .chatbot-launcher,
+        .chatbot-icon, .chatbot-float, .chatbot-floating-button,
+        .chat-toggle, .chat-launcher, .chatbot-trigger {
+            max-width: calc(100vw - 24px);
+            touch-action: manipulation;
+        }
+
+        @media (min-width: 1400px) {
+            .box1 { max-width: 1250px; }
+            .all, .alll, .holder, .display { max-width: 1250px; }
+        }
+
+        /* Laptop and compact desktop */
+        @media (max-width: 1200px) {
+            .header { padding-left: 28px; padding-right: 28px; }
+            .navbar { gap: clamp(18px, 3vw, 42px); margin-right: 12px; }
+            .box1 { gap: 28px; }
+            .paragraph1 { padding-left: 30px; padding-right: 24px; }
+            .title7 { padding-left: 28px; }
+        }
+
+        /* Tablet / iPad */
+        @media (max-width: 900px) {
+            .header {
+                padding: 10px 18px;
+                gap: 12px;
+            }
+
+            .img {
+                width: 66px;
+                height: 66px;
+                object-fit: contain;
+            }
+
+            .navbar {
+                gap: 16px;
+                margin-right: 0;
+            }
+
+            .box1 {
+                grid-template-columns: 1fr;
+                width: min(100% - 36px, 760px);
+                gap: 24px;
+                font-size: 18px;
+            }
+
+            .product-card1 {
+                width: 100%;
+                margin: 18px 0;
+            }
+
+            .paragraph, .paragraph1 {
+                width: 100%;
+                padding: 24px 0;
+                text-align: left;
+                font-size: 18px;
+            }
+
+            .all, .alll, .holder, .display {
+                width: min(100% - 36px, 760px);
+                gap: 18px;
+            }
+
+            .product-card2, .product-card3, .product-card4,
+            .product-card5, .product-card6 {
+                flex: 1 1 220px;
+                max-width: 100%;
+            }
+
+            .page6 { padding: 32px 24px; }
+            .feature { gap: 24px; }
+            .footer-container { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+
+        /* Mobile navigation and layout */
+        @media (max-width: 820px) {
+            .header {
+                position: sticky;
+                top: 0;
+                z-index: 1200;
+                width: 100%;
+                min-height: 68px;
+                padding: 8px 14px;
+            }
+
+            .menu-toggle {
+                display: flex;
+                flex: 0 0 44px;
+                width: 44px;
+                height: 44px;
+            }
+
+            .navbar {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                width: 100%;
+                max-height: calc(100dvh - 70px);
+                overflow-y: auto;
+                margin: 0;
+                padding: 12px 18px 20px;
+                flex-direction: column;
+                align-items: stretch;
+                gap: 0;
+                background: #063b3e;
+                border-radius: 0 0 12px 12px;
+                z-index: 1201;
+            }
+
+            .navbar.open { display: flex; }
+
+            .navbar > a, .navbar .product-menu > a,
+            .navbar .product-menu1 > a {
+                width: 100%;
+                padding: 13px 5px;
+                color: #fff;
+                font-size: 16px;
+                border-bottom: 1px solid rgba(255,255,255,.14);
+            }
+
+            .navbar a::after { display: none; }
+
+            .product-menu, .product-menu1 { position: static; width: 100%; }
+
+            .product-popup, .product-popup1 {
+                display: none;
+                position: static;
+                width: 100%;
+                height: auto;
+                margin: 0 0 8px;
+                padding: 8px 12px;
+                flex-direction: column;
+                gap: 0;
+                background: rgba(255,255,255,.08);
+                border: 0;
+                box-shadow: none;
+                opacity: 1;
+                visibility: visible;
+                transform: none;
+            }
+
+            .product-menu.mobile-open .product-popup,
+            .product-menu1.mobile-open .product-popup1 {
+                display: flex;
+            }
+
+            .product-popup a, .product-popup1 a {
+                width: 100%;
+                margin: 0;
+                padding: 11px 6px;
+                color: #000;
+                font-size: 14px;
+            }
+
+            .diamond-menu { width: 100%; }
+            .diamond-btn { width: 100%; }
+            .diamond-side-popup {
+                position: static;
+                width: 100%;
+                margin-top: 6px;
+                box-shadow: none;
+            }
+
+            .hero { margin-top: 20px; padding: 32px 18px; }
+            .hero h1 { font-size: clamp(30px, 7vw, 46px); }
+            .hero p { font-size: clamp(15px, 3vw, 19px); }
+
+            .page1, .page2, .page3, .page4, .page5, .page6 {
+                min-height: auto;
+                height: auto;
+            }
+
+            .page1 .hero-image {
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 14px;
+                margin-top: 20px;
+                padding: 0 14px;
+            }
+
+            .page1 .product-card {
+                width: 100%;
+                min-width: 0;
+                min-height: 230px;
+                margin: 0;
+                padding: 16px 10px;
+            }
+
+            .page1 .product-image,
+            .page1 .product-image.elite0 {
+                width: 100%;
+                max-width: 100%;
+                height: 190px;
+                max-height: 190px;
+                object-fit: contain;
+                margin: 0 auto;
+            }
+
+            .description { font-size: clamp(19px, 3vw, 24px); padding: 24px 12px 0; }
+            .page-title, .page-title1 { padding-top: 36px; }
+            .paragraph1 { padding: 28px 20px; }
+            .title7 { padding: 30px 0 18px; }
+            .page6 { padding: 28px 18px; }
+            .footer { padding: 40px 22px 24px; }
+        }
+
+        /* Standard mobile */
+        @media (max-width: 600px) {
+            .hero { padding: 26px 15px; }
+            .hero h1 { font-size: clamp(27px, 8vw, 38px); }
+            .hero p { font-size: 15px; }
+
+            .box1 {
+                width: calc(100% - 28px);
+                padding: 12px 0 0;
+                gap: 18px;
+                font-size: 16px;
+            }
+
+            .product-card, .product-card1, .product-card2,
+            .product-card3, .product-card4 {
+                min-width: 0;
+                max-width: 100%;
+                border-radius: 15px;
+            }
+
+            .product-card1 { min-height: 0; padding: 18px 12px; }
+            .product-image.elite1, .product-image.elite0 {
+                width: 100%;
+                max-width: 100%;
+                max-height: 240px;
+                margin: 12px auto;
+            }
+
+            .all, .alll, .holder, .display {
+                width: calc(100% - 28px);
+                padding: 0;
+                gap: 14px;
+                margin: 18px auto;
+            }
+
+            .product-card2, .product-card3, .product-card4,
+            .product-card5, .product-card6 {
+                flex: 1 1 100%;
+                width: 100%;
+                max-width: 100%;
+                margin-top: 12px;
+                padding: 20px 16px;
+            }
+
+            .product-car5 { margin-top: 0; }
+            .product-card5 { margin-top: 0; }
+            .product-image.try, .product-image.tray,
+            .product-image.tary, .product-image.trye {
+                width: 100%;
+                max-width: 100%;
+                max-height: 260px;
+                margin: 10px auto;
+            }
+
+            .paragraph, .paragraph1, .paragraph2 {
+                padding: 16px 0;
+                font-size: 16px;
+                line-height: 1.7;
+            }
+
+            .page6 { padding: 26px 14px; }
+            .page6 table { min-width: 420px; }
+            .page6 .table { overflow-x: auto; }
+
+            .footer { padding: 36px 18px 22px; }
+            .footer-cta h1 { font-size: 25px; line-height: 1.4; }
+            .footer-container { grid-template-columns: 1fr; gap: 24px; padding: 0 0 30px; }
+            .footer-column h3, .footer-column h4,
+            .footer-column p, .quick-links a { text-align: left; }
+            .footer-bottom { flex-direction: column; align-items: flex-start; gap: 16px; }
+            .certificates { flex-wrap: wrap; }
+            .certificate { width: 70px; height: 68px; }
+
+            .contact-overlay { padding: 12px; }
+            .contact-box { padding: 28px 18px; }
+            .contact-box h2 { font-size: 23px; }
+
+            .floating-whatsapp {
+                right: max(100px, env(safe-area-inset-right));
+                bottom: max(24px, env(safe-area-inset-bottom));
+                width: 55px;
+                height: 55px;
+                font-size: 32px;
+            }
+
+            #chatbot, .chatbot, .chatbot-container, .chatbot-widget,
+            .chatbot-wrapper, .chat-widget, .chat-widget-container,
+            .chatbot-box {
+                width: min( calc(100vw - 24px), 360px);
+                max-width: calc(100vw - 24px);
+            }
+        }
+
+        /* Small phones */
+        @media (max-width: 380px) {
+            .header { padding: 7px 10px; min-height: 62px; }
+            .img { width: 48px; height: 48px; }
+            .menu-toggle { width: 40px; height: 40px; flex-basis: 40px; }
+            .hero { padding: 22px 12px; }
+            .hero h1 { font-size: 27px; }
+            .page1 .hero-image { grid-template-columns: 1fr; }
+            .page1 .product-card { min-height: 210px; }
+            .page1 .product-image, .page1 .product-image.elite0 {
+                height: 175px;
+                max-height: 175px;
+            }
+            .description { font-size: 18px; }
+            .footer { padding-left: 14px; padding-right: 14px; }
+            .floating-whatsapp {
+                width: 52px;
+                height: 52px;
+                font-size: 29px;
+                right: max(100px, env(safe-area-inset-right));
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            *, *::before, *::after {
+                animation-duration: .01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: .01ms !important;
+            }
+        }
+
     </style>
 </head>
 <body>
@@ -2309,7 +2774,7 @@
 
                 <h4>SALES INQUIRY</h4>
                 <p>
-                    Phone : +91 90540 05433<br>
+                    Phone : +91 9033793379<br>
                     Email : info@ldtecs.com
                 </p>
 

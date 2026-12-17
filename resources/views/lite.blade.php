@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <!-- LITE PAGE -->
 <title>LDTECS | CLASSIFIER Lite | Portable Diamond Detector</title>
 <meta name="description" content="Explore the LDTECS CLASSIFIER Lite, a compact and portable diamond detection solution designed for convenient use.">
@@ -2055,7 +2055,302 @@
             }
         }
 
-    </style>
+    
+
+        /* =========================================================
+           FINAL RESPONSIVE + NATIVE ZOOM SUPPORT
+           Desktop / laptop / tablet / iPad / mobile / small mobile
+           ========================================================= */
+
+        /* Natural document scaling: do not use CSS zoom or fixed page scaling. */
+        html {
+            width: 100%;
+            min-width: 320px;
+            scroll-behavior: smooth;
+            -webkit-text-size-adjust: 100%;
+            text-size-adjust: 100%;
+            touch-action: pan-x pan-y pinch-zoom;
+        }
+
+        body {
+            width: 100%;
+            min-width: 320px;
+            max-width: 100%;
+            overflow-x: clip;
+            overflow-y: auto;
+            touch-action: pan-x pan-y pinch-zoom;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
+        img, video, iframe, svg {
+            max-width: 100%;
+        }
+
+        img {
+            height: auto;
+        }
+
+        .page, .page1, .page2, .page3, .page4, .page5, .page6,
+        .hero, .hero1, .hero-image, .footer, .footer-container {
+            max-width: 100%;
+            min-width: 0;
+        }
+
+        .page1, .page2, .page3, .page4, .page5, .page6 {
+            height: auto;
+        }
+
+        .box1, .feature, .all, .alll, .holder, .display,
+        .footer-container, .footer-bottom {
+            min-width: 0;
+        }
+
+        .paragraph, .paragraph1, .paragraph2, p, h1, h2, h3, h4, a, td {
+            overflow-wrap: anywhere;
+        }
+
+        .page6 .table {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .page6 table {
+            width: 70%;
+            max-width: 70%;
+            table-layout: auto;
+        }
+
+        .technical {
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+        }
+
+        .contact-overlay {
+            padding: max(12px, env(safe-area-inset-top))
+                     max(12px, env(safe-area-inset-right))
+                     max(12px, env(safe-area-inset-bottom))
+                     max(12px, env(safe-area-inset-left));
+            overflow-y: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .contact-box {
+            width: min(100%, 450px);
+            max-height: calc(100dvh - 32px);
+            overflow-y: auto;
+            padding: clamp(18px, 4vw, 35px);
+        }
+
+        /* Floating actions stay anchored to the visible screen during zoom/scroll. */
+        .floating-whatsapp {
+            position: fixed !important;
+            right: max(100px, calc(env(safe-area-inset-right) + 72px)) !important;
+            bottom: max(22px, env(safe-area-inset-bottom)) !important;
+            z-index: 9997 !important;
+            width: clamp(48px, 4.2vw, 60px) !important;
+            height: clamp(48px, 4.2vw, 60px) !important;
+            min-width: 48px;
+            min-height: 48px;
+            display: flex !important;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            font-size: clamp(27px, 2.5vw, 36px) !important;
+            line-height: 1;
+            box-shadow: 0 4px 16px rgba(0,0,0,.24);
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        /* Chatbot launcher/widget common selectors used by the included partial.
+           Keep it above page content and inside the viewport at every width. */
+        #chatbot, #chatbot-container, #chatbot-widget, #chatbotWindow,
+        #chatbot-window, #chatWidget, #chat-widget, .chatbot,
+        .chatbot-container, .chatbot-widget, .chatbot-window,
+        .chat-widget, .chat-window {
+            max-width: min( min( calc(100vw - 24px), 390px), 100%);
+        }
+
+        #chatbot-button, #chatbot-toggle, #chatbotBtn, #chatbotIcon,
+        #chatbot-launcher, #chatbotLauncher, #chat-toggle, #chatToggle,
+        .chatbot-button, .chatbot-toggle, .chatbot-launcher,
+        .chat-launcher, .chatbot-icon, .chat-icon {
+            position: fixed;
+            right: max(22px, env(safe-area-inset-right));
+            bottom: max(22px, env(safe-area-inset-bottom));
+            z-index: 9998;
+            max-width: calc(100vw - 24px);
+        }
+
+        @media (min-width: 1400px) {
+            .box1 { max-width: 1280px; }
+            .all, .alll, .holder, .display { max-width: 1280px; }
+            .footer-container, .footer-bottom { max-width: 1280px; }
+        }
+
+        /* Laptop and compact desktop */
+        @media (min-width: 1025px) and (max-width: 1399px) {
+            .header { padding-left: clamp(22px, 3vw, 50px); padding-right: clamp(22px, 3vw, 50px); }
+            .navbar { gap: clamp(18px, 3vw, 60px); margin-right: clamp(0px, 2vw, 30px); }
+            .hero h1 { font-size: clamp(36px, 4vw, 50px); }
+            .box1 { gap: 28px; }
+            .footer-container { gap: clamp(24px, 4vw, 60px); }
+        }
+
+        /* Tablet and iPad portrait/landscape */
+        @media (min-width: 601px) and (max-width: 1024px) {
+            .header { padding: 10px 22px; }
+            .img { width: 70px; height: 70px; object-fit: contain; }
+            .navbar { gap: 18px; margin-right: 0; }
+            .hero { margin-top: 25px; padding: 35px 24px; }
+            .hero h1 { font-size: clamp(30px, 5vw, 44px); }
+            .box1 { grid-template-columns: 1fr; gap: 24px; padding: 20px; }
+            .product-card1 { width: 100%; margin: 20px 0; }
+            .product-image.elite1 { width: 100%; max-width: 100%; }
+            .page6 { padding: 32px 22px; }
+            .feature { gap: 24px; }
+            .specifications, .software { flex: 1 1 100%; }
+            .footer-container { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+            
+        }
+
+        /* Mobile */
+        @media (max-width: 820px) {
+            .header {
+                width: 100%;
+                max-width: 100%;
+                padding: 8px 16px;
+            }
+
+            .navbar {
+                left: 0;
+                right: 0;
+                width: 100%;
+                max-width: 100%;
+            }
+
+            .hero { width: 100%; margin-top: 0; }
+            .hero-img { width: 100%; max-width: 100%; object-fit: cover; }
+            .box1 { grid-template-columns: minmax(0, 1fr); }
+            .product-card1, .product-card2, .product-card3, .product-card4,
+            .product-card5, .product-card6, .product-card8 {
+                max-width: 100%;
+                min-width: 0;
+            }
+
+            .all, .alll, .holder, .display {
+                width: 100%;
+                padding-left: 16px;
+                padding-right: 16px;
+            }
+
+            .footer-container { grid-template-columns: minmax(0, 1fr); }
+            .footer-bottom { align-items: flex-start; }
+            .paragraph1 { padding: 28px 18px; }
+            .title7 { padding: 24px 0; }
+            .technical { width: 100%; }
+
+            .floating-whatsapp {
+                right: max(100px, calc(env(safe-area-inset-right) + 64px)) !important;
+                bottom: max(28px, env(safe-area-inset-bottom)) !important;
+                width: 52px !important;
+                height: 52px !important;
+                font-size: 31px !important;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .page1, .page2, .page3, .page4, .page5, .page6 {
+                width: 100%;
+                min-height: 0;
+                padding-left: 14px;
+                padding-right: 14px;
+            }
+
+            .page1 .hero-image {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            .description { font-size: clamp(19px, 5vw, 25px); }
+            .paragraph, .paragraph1, .paragraph2 { font-size: 16px; line-height: 1.7; }
+            .page-title, .page-title1, .title6, .title7 { font-size: 18px; }
+            .product-card { min-height: 0; }
+            .product-card1 { min-height: 0; }
+            .product-image.elite1, .product-image.elite0 {
+                width: 100%;
+                max-width: 100%;
+                height: auto;
+                max-height: 300px;
+            }
+
+            .page6 { padding: 28px 14px; }
+            .page6 .table { width: 100%; }
+            .page6 table { min-width: 520px; }
+            .footer { padding: 38px 18px 24px; }
+            .footer-cta h1 { font-size: clamp(22px, 6vw, 30px); }
+
+            .floating-whatsapp {
+                right: max(100px, calc(env(safe-area-inset-right) + 64px)) !important;
+                bottom: max(28px, env(safe-area-inset-bottom)) !important;
+                width: 52px !important;
+                height: 52px !important;
+                font-size: 31px !important;
+            }
+
+            #chatbot, #chatbot-container, #chatbot-widget, #chatbotWindow,
+            #chatbot-window, #chatWidget, #chat-widget, .chatbot,
+            .chatbot-container, .chatbot-widget, .chatbot-window,
+            .chat-widget, .chat-window {
+                width: min(360px, calc(100vw - 24px)) !important;
+                max-width: calc(100vw - 24px) !important;
+            }
+
+            #chatbot-button, #chatbot-toggle, #chatbotBtn, #chatbotIcon,
+            #chatbot-launcher, #chatbotLauncher, #chat-toggle, #chatToggle,
+            .chatbot-button, .chatbot-toggle, .chatbot-launcher,
+            .chat-launcher, .chatbot-icon, .chat-icon {
+                right: max(16px, env(safe-area-inset-right)) !important;
+                bottom: max(16px, env(safe-area-inset-bottom)) !important;
+            }
+        }
+
+        /* Small phones */
+        @media (max-width: 380px) {
+            .header { padding-left: 10px; padding-right: 10px; }
+            .img { width: 48px; height: 48px; }
+            .menu-toggle { width: 40px; height: 40px; }
+            .hero { padding-left: 12px; padding-right: 12px; }
+            .hero h1, .page1 .hero h1 { font-size: clamp(23px, 7.5vw, 30px); }
+            .all, .alll, .holder, .display { padding-left: 10px; padding-right: 10px; }
+            .product-card, .product-card1, .product-card2, .product-card3,
+            .product-card4, .product-card5, .product-card6 {
+                padding-left: 12px;
+                padding-right: 12px;
+                border-radius: 14px;
+            }
+            .contact-box { padding: 18px 14px; }
+            .floating-whatsapp {
+                width: 48px !important;
+                height: 48px !important;
+                font-size: 28px !important;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            *, *::before, *::after {
+                animation-duration: .01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: .01ms !important;
+            }
+        }
+
+</style>
 </head>
 <body>
     
@@ -2438,7 +2733,7 @@
 
                 <h4>SALES INQUIRY</h4>
                 <p>
-                    Phone : +91 90540 05433<br>
+                    Phone : +91 9033793379<br>
                     Email : info@ldtecs.com
                 </p>
 

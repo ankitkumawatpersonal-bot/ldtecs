@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <!-- BASIC SEO -->
     <title>LDTECS | Diamond Detection & Technology Solutions</title>
 
@@ -12,8 +12,6 @@
     <meta name="robots" content="index, follow">
 
     <meta name="author" content="LDTECS">
-
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- CANONICAL URL -->
     <link rel="canonical" href="https://ldtecs.com/">
@@ -2131,6 +2129,613 @@
             }
         }
 
+    
+
+        /* =========================================================
+           RESPONSIVE LAYOUT + BROWSER ZOOM SUPPORT
+           Desktop / laptop / tablet / iPad / mobile / small mobile
+           Keep browser-native zoom and pinch zoom enabled.
+        ========================================================== */
+
+        html {
+            width: 100%;
+            min-width: 0;
+            scroll-padding-top: 1rem;
+            -webkit-text-size-adjust: 100%;
+            text-size-adjust: 100%;
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+        }
+
+        body {
+            width: 100%;
+            min-width: 0;
+            max-width: 100%;
+            overflow-x: clip;
+        }
+
+        img,
+        video,
+        iframe,
+        svg {
+            max-width: 100%;
+        }
+
+        button,
+        input,
+        textarea,
+        select {
+            max-width: 100%;
+            font: inherit;
+        }
+
+        .page1,
+        .page2,
+        .page5,
+        .hero,
+        .services-section,
+        .footer,
+        .footer-container,
+        .footer-bottom {
+            min-width: 0;
+            max-width: 100%;
+        }
+
+        .hero {
+            width: 100%;
+            padding-inline: clamp(16px, 5vw, 80px);
+        }
+
+        .hero h1 {
+            width: 100%;
+            max-width: 1000px;
+            font-size: clamp(2rem, 6.5vw, 6.25rem);
+            overflow-wrap: anywhere;
+        }
+
+        .hero p {
+            width: 100%;
+            max-width: 900px;
+            font-size: clamp(1rem, 2vw, 1.875rem);
+            overflow-wrap: anywhere;
+        }
+
+        .products-container {
+            width: min(100%, 1500px);
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+
+        .product-card {
+            width: 100%;
+            min-width: 0;
+        }
+
+        .services-section {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .service-card,
+        .card-content,
+        .footer-column {
+            min-width: 0;
+        }
+
+        .footer-container {
+            grid-template-columns: minmax(0, 1fr) minmax(0, .8fr) minmax(0, .7fr);
+        }
+
+        .contact {
+            margin-left: 0;
+        }
+
+        .footer-column p,
+        .quick-links a,
+        .navbar a,
+        .card-content p,
+        .card-content li {
+            overflow-wrap: anywhere;
+        }
+
+        /* Large desktop and standard laptop */
+        @media (min-width: 1201px) {
+            .header {
+                padding-inline: clamp(24px, 3.5vw, 60px);
+            }
+
+            .navbar {
+                gap: clamp(20px, 3vw, 60px);
+                margin-right: clamp(0px, 2vw, 35px);
+            }
+        }
+
+        /* Laptop and tablet landscape */
+        @media (max-width: 1200px) {
+            .header {
+                padding-inline: clamp(18px, 3vw, 36px);
+            }
+
+            .navbar {
+                gap: clamp(14px, 2vw, 28px);
+                margin-right: 0;
+            }
+
+            .navbar a {
+                font-size: clamp(13px, 1.25vw, 16px);
+            }
+
+            .products-container {
+                width: 100%;
+                gap: 18px;
+            }
+
+            .product-card {
+                padding-inline: 12px;
+            }
+
+            .services-section {
+                padding-inline: 3%;
+                gap: 22px;
+            }
+
+            .footer-container {
+                gap: 30px;
+            }
+        }
+
+        /* Tablet / iPad portrait */
+        @media (max-width: 900px) {
+            .header {
+                padding: 10px 20px;
+            }
+
+            .products-container {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .product-card {
+                min-height: 360px;
+            }
+
+            .services-section {
+                grid-template-columns: 1fr;
+            }
+
+            .design-column {
+                border-left: 0;
+                border-top: 2px solid rgba(28, 77, 115, .25);
+                padding: 24px 0 0;
+            }
+
+            .footer-container {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .contact {
+                text-align: left;
+            }
+        }
+
+        /* Mobile navigation and compact tablets */
+        @media (max-width: 820px) {
+            .header {
+                position: relative;
+                display: flex;
+                width: 100%;
+                min-height: 68px;
+                gap: 12px;
+                padding: 8px 16px;
+            }
+
+            .logo {
+                min-width: 0;
+            }
+
+            .img {
+                width: 58px;
+                height: 58px;
+                object-fit: contain;
+            }
+
+            .menu-toggle {
+                display: flex;
+                margin-left: auto;
+            }
+
+            .navbar {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                width: 100%;
+                max-height: calc(100dvh - 75px);
+                overflow-x: hidden;
+                overflow-y: auto;
+                margin: 0;
+                padding: 12px 18px 18px;
+                flex-direction: column;
+                align-items: stretch;
+                gap: 0;
+                background: rgba(0, 43, 46, .98);
+                z-index: 1100;
+            }
+
+            .navbar.open {
+                display: flex;
+            }
+
+            .navbar > a,
+            .navbar .product-menu > .product-link {
+                width: 100%;
+                min-height: 44px;
+                padding: 12px 4px;
+                font-size: 15px;
+            }
+
+            .product-menu {
+                width: 100%;
+                min-width: 0;
+            }
+
+            .product-popup,
+            .product-popup1 {
+                position: static;
+                display: none;
+                width: 100%;
+                max-width: 100%;
+                height: auto;
+                margin: 6px 0 10px;
+                padding: 8px;
+                flex-direction: column;
+                transform: none;
+                box-shadow: none;
+                opacity: 1;
+                visibility: visible;
+                overflow: visible;
+            }
+
+            .product-menu.mobile-open .product-popup,
+            .product-menu.mobile-open .product-popup1 {
+                display: flex;
+            }
+
+            .diamond-side-popup {
+                position: static;
+                width: 100%;
+                max-width: 100%;
+                margin: 8px 0;
+            }
+
+            .hero {
+                min-height: 55vh;
+                padding: 48px 20px;
+            }
+
+            .hero h1 {
+                font-size: clamp(2rem, 7vw, 3.5rem);
+                line-height: 1.15;
+            }
+
+            .hero p {
+                font-size: clamp(1rem, 2.8vw, 1.35rem);
+            }
+
+            .page2 {
+                padding: 48px 20px 60px;
+            }
+
+            .product-card {
+                min-height: 340px;
+            }
+
+            .product-image-link {
+                height: clamp(180px, 28vw, 250px);
+            }
+
+            .footer-container {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        /* Mobile phones */
+        @media (max-width: 600px) {
+            .page2 {
+                padding: 38px 14px 48px;
+            }
+
+            .products-title,
+            .clients-heading h2 {
+                font-size: clamp(26px, 7vw, 34px);
+            }
+
+            .products-container {
+                grid-template-columns: minmax(0, 1fr);
+                width: min(100%, 460px);
+                gap: 22px;
+            }
+
+            .product-card {
+                width: 100%;
+                min-height: 0;
+                padding: 18px 14px;
+            }
+
+            .product-image-link {
+                height: clamp(190px, 58vw, 300px);
+            }
+
+            .product-image,
+            .product-image.elite,
+            .product-image.lite,
+            .product-image.nano {
+                width: 100%;
+                height: 100%;
+                object-fit: contain;
+            }
+
+            .diem {
+                margin-top: 12px;
+            }
+
+            .diem h2 {
+                font-size: clamp(20px, 6vw, 30px);
+                letter-spacing: clamp(2px, 1vw, 5px);
+            }
+
+            .diem h3 {
+                font-size: clamp(15px, 4vw, 19px);
+                letter-spacing: 3px;
+            }
+
+            .diem p {
+                font-size: 15px;
+            }
+
+            .services-title {
+                padding: 30px 14px 18px;
+            }
+
+            .services-title h1 {
+                font-size: clamp(25px, 7vw, 32px);
+            }
+
+            .services-section {
+                padding: 22px 14px;
+                gap: 24px;
+            }
+
+            .service-card {
+                align-items: flex-start;
+                gap: 12px;
+                padding: 12px;
+            }
+
+            .service-card img {
+                width: 36%;
+                height: 145px;
+                object-fit: cover;
+            }
+
+            .card-content h3 {
+                font-size: 15px;
+            }
+
+            .card-content p,
+            .card-content li {
+                font-size: 12px;
+            }
+
+            .footer {
+                padding: 38px 18px 22px;
+            }
+
+            .footer-cta h1 {
+                font-size: clamp(22px, 6vw, 28px);
+                line-height: 1.4;
+            }
+
+            .footer-container {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 24px;
+                padding: 0 0 30px;
+            }
+
+            .footer-column h3,
+            .footer-column h4,
+            .footer-column p,
+            .quick-links a {
+                text-align: left;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 14px;
+            }
+
+            .footer-policy {
+                gap: 8px;
+            }
+
+            .contact-overlay {
+                padding: 12px;
+            }
+
+            .contact-box {
+                max-height: calc(100dvh - 24px);
+                overflow-y: auto;
+                padding: 28px 18px;
+            }
+
+            .floating-whatsapp {
+                right: 16px !important;
+                bottom: 18px !important;
+            }
+        }
+
+        /* Floating WhatsApp + chatbot: responsive positioning */
+        .floating-whatsapp {
+            right: clamp(84px, 7vw, 104px) !important;
+            bottom: max(22px, env(safe-area-inset-bottom)) !important;
+            width: clamp(48px, 4.2vw, 60px);
+            height: clamp(48px, 4.2vw, 60px);
+            font-size: clamp(29px, 2.8vw, 38px);
+            z-index: 10000;
+        }
+
+        /* Common chatbot launcher/container selectors used by chatbot partials.
+           Keep the chatbot at the far right and WhatsApp immediately to its left. */
+        #chatbot,
+        #chatbot-widget,
+        #chatbot-container,
+        #chatbotBox,
+        .chatbot-container,
+        .chatbot-widget,
+        .chatbot-wrapper {
+            max-width: min( min(380px, calc(100vw - 24px)), 100% );
+        }
+
+        #chatbot-toggle,
+        #chatbotToggle,
+        #chatbot-toggler,
+        #chatbotToggler,
+        #chatbot-button,
+        #chatbotButton,
+        .chatbot-toggle,
+        .chatbot-toggler,
+        .chatbot-button,
+        .chatbot-icon {
+            max-width: calc(100vw - 24px);
+            z-index: 10001;
+        }
+
+        @media (max-width: 900px) {
+            .floating-whatsapp {
+                right: 100px !important;
+                bottom: max(28px, env(safe-area-inset-bottom)) !important;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .floating-whatsapp {
+                right: 100px !important;
+                bottom: max(28px, env(safe-area-inset-bottom)) !important;
+                width: 55px;
+                height: 55px;
+                font-size: 31px;
+            }
+
+            #chatbot,
+            #chatbot-widget,
+            #chatbot-container,
+            #chatbotBox,
+            .chatbot-container,
+            .chatbot-widget,
+            .chatbot-wrapper {
+                width: min(340px, calc(100vw - 24px)) !important;
+                max-width: calc(100vw - 24px) !important;
+                right: 12px !important;
+                left: auto !important;
+            }
+
+            #chatbot-toggle,
+            #chatbotToggle,
+            #chatbot-toggler,
+            #chatbotToggler,
+            #chatbot-button,
+            #chatbotButton,
+            .chatbot-toggle,
+            .chatbot-toggler,
+            .chatbot-button,
+            .chatbot-icon {
+                max-width: 50px;
+                max-height: 50px;
+            }
+        }
+
+        @media (max-width: 380px) {
+            .floating-whatsapp {
+                right: 72px !important;
+                width: 46px;
+                height: 46px;
+                font-size: 28px;
+            }
+        }
+
+        /* Small mobile phones */
+        @media (max-width: 380px) {
+            .header {
+                padding-inline: 10px;
+            }
+
+            .img {
+                width: 48px;
+                height: 48px;
+            }
+
+            .hero {
+                padding: 36px 14px;
+            }
+
+            .hero h1 {
+                font-size: clamp(26px, 8vw, 32px);
+            }
+
+            .hero p {
+                font-size: 14px;
+            }
+
+            .page2 {
+                padding-inline: 10px;
+            }
+
+            .product-card {
+                padding: 14px 10px;
+            }
+
+            .service-card {
+                flex-direction: column;
+            }
+
+            .service-card img {
+                width: 100%;
+                height: 180px;
+            }
+
+            .card-content {
+                width: 100%;
+            }
+
+            .footer {
+                padding-inline: 14px;
+            }
+
+            .footer-policy,
+            .copyright {
+                font-size: 11px;
+            }
+        }
+
+        /* Browser zoom / accessibility: do not lock page scaling. */
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                animation-duration: .01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: .01ms !important;
+            }
+        }
+
     </style>
 </head>
 <body>
@@ -2458,121 +3063,6 @@
 
         </div> 
     </section>
-
-    <!-- <section class="page5" id="our-clients">
-
-        <div class="clients-section">
-
-            Section Heading
-            <div class="clients-heading">
-
-                <h2>
-                    Our Clients
-                </h2>
-            </div>
-
-            Clients Marquee
-            <div class="marquee">
-
-                <div class="marquee-track">
-
-                    First Group
-                    <div class="marquee-group">
-
-                        <div class="client-card">
-                            <img src="seven.png" alt="Seven Star">
-                        </div>
-
-                        <div class="client-card">
-                            <img src="tenx.png" alt="Tenx">
-                        </div>
-
-                        <div class="client-card">
-                            <img src="uni-design.png" alt="Uni Design">
-                        </div>
-
-                        <div class="client-card">
-                            <img src="mahavir.png" alt="Mahavir">
-                        </div>
-
-                        <div class="client-card1">
-                            <img src="shivaye.png" alt="Shivaye Diamonds">
-                        </div>
-
-                        <div class="client-card">
-                            <img src="hari-krishana.svg" alt="Hari Krishna">
-                        </div>
-
-                        <div class="client-card1">
-                            <img src="mahindra diamonds.png" alt="Mahindra Diamonds">
-                        </div>
-
-                        <div class="client-card">
-                            <img src="manisha gems.webp" alt="Manisha Gems">
-                        </div>
-
-                        <div class="client-card">
-                            <img src="nature.png" alt="Nature's Art">
-                        </div>
-
-                        <div class="client-card1">
-                            <img src="rpv.png" alt="RPV Diamonds">
-                        </div>
-
-                    </div>
-
-                    Duplicate Group for Infinite Animation
-                    <div class="marquee-group" aria-hidden="true">
-
-                        <div class="client-card">
-                            <img src="seven.png" alt="">
-                        </div>
-
-                        <div class="client-card">
-                            <img src="tenx.png" alt="">
-                        </div>
-
-                        <div class="client-card">
-                            <img src="uni-design.png" alt="">
-                        </div>
-
-                        <div class="client-card">
-                            <img src="mahavir.png" alt="">
-                        </div>
-
-                        <div class="client-card1">
-                            <img src="shivaye.png" alt="">
-                        </div>
-
-                        <div class="client-card">
-                            <img src="hari-krishana.svg" alt="">
-                        </div>
-
-                        <div class="client-card1">
-                            <img src="mahindra diamonds.png" alt="">
-                        </div>
-
-                        <div class="client-card">
-                            <img src="manisha gems.webp" alt="">
-                        </div>
-
-                        <div class="client-card">
-                            <img src="nature.png" alt="">
-                        </div>
-
-                        <div class="client-card1">
-                            <img src="rpv.png" alt="">
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section> -->
     
     <footer class="footer">
 
@@ -2620,14 +3110,13 @@
 
                 <h4>SALES INQUIRY</h4>
                 <p>
-                    Phone : +91 90540 05433<br>
+                    Phone : +91 9033793379<br>
                     Email : info@ldtecs.com
                 </p>
 
                 <h4>FOLLOW US</h4>
 
                 <div class="social-icons">
-                    <!-- <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a> -->
                     <a href="https://www.youtube.com/@LDTECS" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
                     <a href="https://www.instagram.com/ld_tecs/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
                     <a href="https://www.linkedin.com/authwall?trk=bf&trkInfo=AQF6SVfDW8dMpQAAAaGgRYjQDDWKlkCxtYSNKhF1yF23BYZARKJpU-uVm1s6s28WnW9_c-7nLmx5buf2Q9Yxv0JXgiVC_K0sQmz0BFS_A6KRG4uwJWtbZ191Nsi2ch4PtaQ2G-s=&original_referer=&sessionRedirect=https%3A%2F%2Fwww.linkedin.com%2Fcompany%2Fldtecs%2F%3FviewAsMember%3Dtrue" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>

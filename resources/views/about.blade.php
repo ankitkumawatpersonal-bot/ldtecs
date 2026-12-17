@@ -3273,6 +3273,10 @@
                             <img src="rpv.png" alt="RPV Diamonds">
                         </div>
 
+                        <div class="client-card">
+                            <img src="shashwat jewels.jpg" alt="Shashwat jewels">
+                        </div>
+
                     </div>
 
                     <!-- Duplicate Group for Infinite Animation -->
@@ -3316,6 +3320,10 @@
 
                         <div class="client-card1">
                             <img src="rpv.png" alt="">
+                        </div>
+
+                        <div class="client-card">
+                            <img src="shashwat jewels.jpg" alt="">
                         </div>
 
                     </div>
@@ -3365,7 +3373,6 @@
                 <a href="/3d-printing"> 3D Printing Services </a>
                 <a href="/cad-design"> 3D CAD Design Services </a>
                 <a href="/r&d-services">R&D Services</a>
-                <!-- <a href="/career">Career</a> -->
                 <a href="/about">About Us</a>
                 <a href="/" id="footerContact">Contact Us</a>
             </div>
@@ -3376,7 +3383,7 @@
 
                 <h4>SALES INQUIRY</h4>
                 <p>
-                    Phone : +91 90540 05433<br>
+                    Phone : +91 9033793379<br>
                     Email : info@ldtecs.com
                 </p>
 

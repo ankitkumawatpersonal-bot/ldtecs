@@ -1814,7 +1814,7 @@
             <div class="footer-column contact" id="contect">
                 <h3>CONTACT US</h3>
                 <h4>SALES INQUIRY</h4>
-                <p> Phone : +91 90540 05433<br>
+                <p> Phone : +91 9033793379<br>
                     Email : info@ldtecs.com
                 </p>
 
