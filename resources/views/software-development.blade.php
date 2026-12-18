@@ -1611,6 +1611,20 @@
             }
         }
 
+
+        /* Fix desktop-site mode on phones: do not force the products section
+           to occupy 90% of the phone's unusually tall CSS viewport. */
+        .page1 {
+            min-height: auto !important;
+            height: auto !important;
+        }
+
+        @media (min-width: 701px) {
+            .page1 {
+                padding-bottom: 55px;
+            }
+        }
+
     </style>
 </head>
 <body>
