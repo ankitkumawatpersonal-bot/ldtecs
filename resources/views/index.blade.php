@@ -1876,7 +1876,7 @@
         /* Mobile */
         @media (max-width: 600px) {
             .floating-whatsapp {
-                right: 120px;
+                right: 100px;
                 bottom: 25px;
                 width: 55px;
                 height: 55px;
