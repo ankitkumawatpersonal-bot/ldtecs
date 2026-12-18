@@ -305,7 +305,7 @@ gsap.from('#source',{
     })
 
     gsap.from('.title6',{
-        x:100,
+        x:-100,
         opacity:0,
         duration:1.5,
         ease:'power3.out',
