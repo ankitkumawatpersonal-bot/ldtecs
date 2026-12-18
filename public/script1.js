@@ -83,7 +83,7 @@ gsap.from('.product-card2',{
 
     scrollTrigger:{
         trigger:'.page-title',
-        start:'top 80%',
+        start:'top 90%',
         toggleActions: 'play none none reverse'
     }
 })
@@ -97,7 +97,7 @@ gsap.from('.product-card3',{
 
     scrollTrigger:{
         trigger:'.page-title',
-        start:'top 80%',
+        start:'top 90%',
         toggleActions: 'play none none reverse'
     }
 })
@@ -505,7 +505,7 @@ gsap.from('#source',{
 
         scrollTrigger: {
             trigger: '.footer',
-            start: 'top 70%',
+            start: 'top 90%',
             toggleActions: 'play none none reverse'
         }
 
@@ -519,7 +519,7 @@ gsap.from('#source',{
 
         scrollTrigger: {
             trigger: '.footer',
-            start: 'top 70%',
+            start: 'top 90%',
             toggleActions: 'play none none reverse'
         }
 
@@ -533,7 +533,7 @@ gsap.from('#source',{
 
         scrollTrigger: {
             trigger: '.footer',
-            start: 'top 70%',
+            start: 'top 90%',
             toggleActions: 'play none none reverse'
         }
 
@@ -547,7 +547,7 @@ gsap.from('#source',{
 
         scrollTrigger: {
             trigger: '.footer',
-            start: 'top 70%',
+            start: 'top 90%',
             toggleActions: 'play none none reverse'
         }
 
@@ -561,7 +561,7 @@ gsap.from('#source',{
 
         scrollTrigger: {
             trigger: '.footer',
-            start: 'top 70%',
+            start: 'top 90%',
             toggleActions: 'play none none reverse'
         }
 
