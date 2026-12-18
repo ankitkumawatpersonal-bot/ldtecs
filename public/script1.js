@@ -82,7 +82,7 @@ gsap.from('.product-card2',{
     ease:'power1.out',
 
     scrollTrigger:{
-        trigger:'.product-card2',
+        trigger:'.page-title',
         start:'top 80%',
         toggleActions: 'play none none reverse'
     }
@@ -96,7 +96,7 @@ gsap.from('.product-card3',{
     ease:'power1.out',
 
     scrollTrigger:{
-        trigger:'.product-card2',
+        trigger:'.page-title',
         start:'top 80%',
         toggleActions: 'play none none reverse'
     }
@@ -110,7 +110,7 @@ gsap.from('.product-card4',{
     ease:'power1.out',
 
     scrollTrigger:{
-        trigger:'.product-card2',
+        trigger:'.page-title',
         start:'top 90%',
         toggleActions: 'play none none reverse'
     }
