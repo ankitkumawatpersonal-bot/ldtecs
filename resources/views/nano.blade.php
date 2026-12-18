@@ -2535,6 +2535,40 @@
             .diamond-side-popup a { white-space: normal; }
         }
 
+        /* Fix desktop-site mode on phones: do not force the products section
+           to occupy 90% of the phone's unusually tall CSS viewport. */
+        .page1 {
+            min-height: auto !important;
+            height: auto !important;
+        }
+        .page2 {
+            min-height: auto !important;
+            height: auto !important;
+        }
+        .page3 {
+            min-height: auto !important;
+            height: auto !important;
+        }
+        .page6 {
+            min-height: auto !important;
+            height: auto !important;
+        }
+
+        @media (min-width: 701px) {
+            .page1 {
+                padding-bottom: 55px;
+            }
+            .page2 {
+                padding-bottom: 55px;
+            }
+            .page3 {
+                padding-bottom: 55px;
+            }
+            .page6 {
+                padding-bottom: 55px;
+            }
+        }
+
     </style>
 </head>
 <body>
