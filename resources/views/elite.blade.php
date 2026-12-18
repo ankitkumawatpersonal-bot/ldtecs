@@ -2519,8 +2519,26 @@
             height: auto !important;
         }
 
+        .page2 {
+            min-height: auto !important;
+            height: auto !important;
+        }
+
+        .page3 {
+            min-height: auto !important;
+            height: auto !important;
+        }
+
         @media (min-width: 701px) {
             .page1 {
+                padding-bottom: 55px;
+            }
+
+            .page2 {
+                padding-bottom: 55px;
+            }
+
+            .page3 {
                 padding-bottom: 55px;
             }
         }
