@@ -2748,6 +2748,14 @@
                 padding-bottom: 55px;
             }
         }
+
+        /* Slightly shift desktop navigation toward the right without changing
+           the logo position or the mobile menu layout. */
+        @media (min-width: 701px) {
+            .header .navbar {
+                margin-right: 35px !important;
+            }
+        }
     </style>
 </head>
 <body>
