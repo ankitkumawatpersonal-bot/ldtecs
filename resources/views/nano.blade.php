@@ -2414,6 +2414,127 @@
             }
         }
 
+        /* Slightly shift desktop navigation toward the right without changing
+           the logo position or the mobile menu layout. */
+        @media (min-width: 701px) {
+            .header .navbar {
+                gap: 50px;
+                margin-right: 55px !important;
+            }
+        }
+
+
+
+        /* FINAL FIXES: responsive product layout, desktop-site mode and navigation */
+        .header {
+            width: 100%;
+            max-width: 100%;
+            min-width: 0;
+        }
+
+        @media (min-width: 821px) {
+            .header {
+                gap: 16px;
+                padding-left: clamp(16px, 3vw, 50px);
+                padding-right: clamp(16px, 3vw, 50px);
+            }
+            .navbar {
+                gap: clamp(12px, 2vw, 30px);
+                margin-right: clamp(0px, 1.5vw, 24px);
+                min-width: 0;
+                flex-wrap: nowrap;
+            }
+            .navbar > a, .navbar .product-menu > a, .navbar .product-menu1 > a {
+                white-space: nowrap;
+                font-size: clamp(12px, 1.15vw, 15px);
+            }
+            .page1 .hero-image {
+                display: grid;
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+                align-items: stretch;
+                justify-content: center;
+                gap: clamp(12px, 2vw, 24px);
+                width: min(100%, 1200px);
+                margin: 40px auto 0;
+                padding: 0 clamp(14px, 2vw, 24px);
+            }
+            .page1 .product-card {
+                width: 100%;
+                max-width: none;
+                min-width: 0;
+                min-height: clamp(230px, 28vw, 360px);
+                height: auto;
+                margin: 0;
+                padding: clamp(12px, 2vw, 24px);
+            }
+            .page1 .product-image.elite0 {
+                width: 100%;
+                max-width: 100%;
+                max-height: 300px;
+                height: auto;
+                object-fit: contain;
+                margin: 10px auto;
+            }
+        }
+
+        @media (min-width: 601px) and (max-width: 820px) {
+            .page1 .hero-image {
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 16px;
+                margin: 24px auto 0;
+                padding: 0 18px;
+            }
+            .page1 .product-card {
+                width: 100%;
+                min-width: 0;
+                min-height: 250px;
+                margin: 0;
+            }
+            .page1 .product-card:last-child {
+                grid-column: 1 / -1;
+                width: min(100%, 360px);
+                justify-self: center;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .page1 .hero-image {
+                display: grid;
+                grid-template-columns: minmax(0, 1fr);
+                width: 100%;
+                gap: 16px;
+                padding: 0 12px;
+            }
+            .page1 .product-card {
+                width: 100%;
+                min-height: 220px;
+                margin: 0;
+            }
+            .page1 .product-image.elite0 {
+                width: 100%;
+                max-width: 100%;
+                height: 210px;
+                max-height: 210px;
+                object-fit: contain;
+            }
+            .navbar {
+                margin: 0 !important;
+            }
+        }
+
+        /* Prevent long product submenu labels from forcing horizontal overflow. */
+        .product-popup, .product-popup1, .diamond-side-popup {
+            max-width: calc(100vw - 24px);
+        }
+        .diamond-side-popup a {
+            overflow-wrap: normal;
+            white-space: nowrap;
+        }
+        @media (max-width: 820px) {
+            .diamond-side-popup a { white-space: normal; }
+        }
+
     </style>
 </head>
 <body>
