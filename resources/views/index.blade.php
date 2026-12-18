@@ -2753,6 +2753,7 @@
            the logo position or the mobile menu layout. */
         @media (min-width: 701px) {
             .header .navbar {
+                font-size: 25px;
                 gap: 50px;
                 margin-right: 55px !important;
             }
