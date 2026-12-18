@@ -96,7 +96,7 @@ gsap.from('.product-card3',{
     ease:'power1.out',
 
     scrollTrigger:{
-        trigger:'.product-card3',
+        trigger:'.product-card2',
         start:'top 80%',
         toggleActions: 'play none none reverse'
     }
@@ -110,7 +110,7 @@ gsap.from('.product-card4',{
     ease:'power1.out',
 
     scrollTrigger:{
-        trigger:'.product-card4',
+        trigger:'.product-card2',
         start:'top 90%',
         toggleActions: 'play none none reverse'
     }
@@ -130,411 +130,358 @@ gsap.from('#source',{
     }
 })
 
-gsap.from('#sourc',{
-    x:-100,
-    opacity:0,
-    duration:1.5,
-    delay:0.1,
-    ease:'power1.out',
+    gsap.from('#sourc',{
+        x:-100,
+        opacity:0,
+        duration:1.5,
+        delay:0.1,
+        ease:'power1.out',
 
-    scrollTrigger:{
-        trigger:'#sourc',
-        start:'top 80%',
-        toggleActions: 'play none none reverse'
-    }
-})
-gsap.from('#sour',{
-    x:-100,
-    opacity:0,
-    duration:1.5,
-    delay:0.2,
-    ease:'power1.out',
+        scrollTrigger:{
+            trigger:'#sourc',
+            start:'top 80%',
+            toggleActions: 'play none none reverse'
+        }
+    })
+    gsap.from('#sour',{
+        x:-100,
+        opacity:0,
+        duration:1.5,
+        delay:0.2,
+        ease:'power1.out',
 
-    scrollTrigger:{
-        trigger:'#sour',
-        start:'top 80%',
-        toggleActions: 'play none none reverse'
-    }
-})
-gsap.from('#sou',{
-    x:-100,
-    opacity:0,
-    duration:1.5,
-    delay:0.3,
-    ease:'power1.out',
+        scrollTrigger:{
+            trigger:'#sour',
+            start:'top 80%',
+            toggleActions: 'play none none reverse'
+        }
+    })
+    gsap.from('#sou',{
+        x:-100,
+        opacity:0,
+        duration:1.5,
+        delay:0.3,
+        ease:'power1.out',
 
-    scrollTrigger:{
-        trigger:'#sou',
-        start:'top 80%',
-        toggleActions: 'play none none reverse'
-    }
-})
-gsap.from('#so',{
-    x:-100,
-    opacity:0,
-    duration:1.5,
-    delay:0.4,
-    ease:'power1.out',
+        scrollTrigger:{
+            trigger:'#sou',
+            start:'top 80%',
+            toggleActions: 'play none none reverse'
+        }
+    })
+    gsap.from('#so',{
+        x:-100,
+        opacity:0,
+        duration:1.5,
+        delay:0.4,
+        ease:'power1.out',
 
-    scrollTrigger:{
-        trigger:'#so',
-        start:'top 80%',
-        toggleActions: 'play none none reverse'
-    }
-})
-gsap.from('#s',{
-    x:-100,
-    opacity:0,
-    duration:1.5,
-    delay:0.5,
-    ease:'power1.out',
+        scrollTrigger:{
+            trigger:'#so',
+            start:'top 80%',
+            toggleActions: 'play none none reverse'
+        }
+    })
+    gsap.from('#s',{
+        x:-100,
+        opacity:0,
+        duration:1.5,
+        delay:0.5,
+        ease:'power1.out',
 
-    scrollTrigger:{
-        trigger:'#s',
-        start:'top 80%',
-        toggleActions: 'play none none reverse'
-    }
-})
+        scrollTrigger:{
+            trigger:'#s',
+            start:'top 80%',
+            toggleActions: 'play none none reverse'
+        }
+    })
 
-gsap.from('#same',{
-    x:-100,
-    opacity:0,
-    duration:1.5,
-    delay:0.6,
-    ease:'power1.out',
+    gsap.from('#same',{
+        x:-100,
+        opacity:0,
+        duration:1.5,
+        delay:0.6,
+        ease:'power1.out',
 
-    scrollTrigger:{
-        trigger:'#same',
-        start:'top 80%',
-        toggleActions: 'play none none reverse'
-    }
-})
-gsap.from('#sam',{
-    x:-100,
-    opacity:0,
-    duration:1.5,
-    delay:0.7,
-    ease:'power1.out',
+        scrollTrigger:{
+            trigger:'#same',
+            start:'top 80%',
+            toggleActions: 'play none none reverse'
+        }
+    })
+    gsap.from('#sam',{
+        x:-100,
+        opacity:0,
+        duration:1.5,
+        delay:0.7,
+        ease:'power1.out',
 
-    scrollTrigger:{
-        trigger:'#same',
-        start:'top 80%',
-        toggleActions: 'play none none reverse'
-    }
-})
+        scrollTrigger:{
+            trigger:'#same',
+            start:'top 80%',
+            toggleActions: 'play none none reverse'
+        }
+    })
 
-gsap.from('#sa',{
-    x:-100,
-    opacity:0,
-    duration:1.5,
-    delay:0.8,
-    ease:'power1.out',
+    gsap.from('#sa',{
+        x:-100,
+        opacity:0,
+        duration:1.5,
+        delay:0.8,
+        ease:'power1.out',
 
-    scrollTrigger:{
-        trigger:'#same',
-        start:'top 80%',
-        toggleActions: 'play none none reverse'
-    }
-})
-gsap.from('#sm',{
-    x:-100,
-    opacity:0,
-    duration:1.5,
-    delay:0.9,
-    ease:'power1.out',
+        scrollTrigger:{
+            trigger:'#same',
+            start:'top 80%',
+            toggleActions: 'play none none reverse'
+        }
+    })
+    gsap.from('#sm',{
+        x:-100,
+        opacity:0,
+        duration:1.5,
+        delay:0.9,
+        ease:'power1.out',
 
-    scrollTrigger:{
-        trigger:'#same',
-        start:'top 80%',
-        toggleActions: 'play none none reverse'
-    }
-})
+        scrollTrigger:{
+            trigger:'#same',
+            start:'top 80%',
+            toggleActions: 'play none none reverse'
+        }
+    })
 
-gsap.from('.page-title1',{
-    x:-100,
-    opacity:0,
-    duration:1.5,
-    delay:0,
-    ease:'power1.out',
+    gsap.from('.page-title1',{
+        x:-100,
+        opacity:0,
+        duration:1.5,
+        delay:0,
+        ease:'power1.out',
 
-    scrollTrigger:{
-        trigger:'.page-title1',
-        start:'top 80%',
-        toggleActions: 'play none none reverse'
-    }
-})
-gsap.from('#tray,.scan',{
-    x:100,
-    opacity:0,
-    duration:1.5,
-    delay:0,
-    ease:'power1.out',
+        scrollTrigger:{
+            trigger:'.page-title1',
+            start:'top 80%',
+            toggleActions: 'play none none reverse'
+        }
+    })
+    gsap.from('#tray,.scan',{
+        x:100,
+        opacity:0,
+        duration:1.5,
+        delay:0,
+        ease:'power1.out',
 
-    scrollTrigger:{
-        trigger:'#tray',
-        start:'top 80%',
-        toggleActions: 'play none none reverse'
-    }
-})
+        scrollTrigger:{
+            trigger:'#tray',
+            start:'top 80%',
+            toggleActions: 'play none none reverse'
+        }
+    })
 
-gsap.from('#holder,.scan1',{
-    x:-100,
-    opacity:0,
-    duration:1.5,
-    delay:0,
-    ease:'power1.out',
+    gsap.from('#holder,.scan1',{
+        x:-100,
+        opacity:0,
+        duration:1.5,
+        delay:0,
+        ease:'power1.out',
 
-    scrollTrigger:{
-        trigger:'#holder',
-        start:'top 80%',
-        toggleActions: 'play none none reverse'
-    }
-})
+        scrollTrigger:{
+            trigger:'#holder',
+            start:'top 80%',
+            toggleActions: 'play none none reverse'
+        }
+    })
 
-gsap.from('#display,.scan2',{
-    x:-100,
-    opacity:0,
-    duration:1.5,
-    ease:'power1.out',
+    gsap.from('#display,.scan2',{
+        x:-100,
+        opacity:0,
+        duration:1.5,
+        ease:'power1.out',
 
-    scrollTrigger:{
-        trigger:'#display',
-        start:'top 80%',
-        toggleActions: 'play none none reverse'
-    }
-})
+        scrollTrigger:{
+            trigger:'#display',
+            start:'top 80%',
+            toggleActions: 'play none none reverse'
+        }
+    })
 
-gsap.from('.title6',{
-    x:100,
-    opacity:0,
-    duration:1.5,
-    ease:'power3.out',
+    gsap.from('.title6',{
+        x:100,
+        opacity:0,
+        duration:1.5,
+        ease:'power3.out',
 
-    scrollTrigger:{
-        trigger:'.title6',
-        start:'top 80%',
-        toggleActions: 'play none none reverse' 
-    }
-})
+        scrollTrigger:{
+            trigger:'.title6',
+            start:'top 80%',
+            toggleActions: 'play none none reverse' 
+        }
+    })
 
-// gsap.from('.technical',{
-//     x:-100,
-//     opacity:0,
-//     duration:1.5,
-//     ease:'power3.out',
 
-//     scrollTrigger:{
-//         trigger:'.technical',
-//         start:'top 80%',
-//         toggleActions: 'play none none reverse' 
-//     }
-// })
+    gsap.from('.title7',{
+        x:-100,
+        opacity:0,
+        duration:1.5,
+        ease:'power3.out',
 
-gsap.from('.title7',{
-    x:-100,
-    opacity:0,
-    duration:1.5,
-    ease:'power3.out',
+        scrollTrigger:{
+            trigger:'.title6',
+            start:'top 80%',
+            toggleActions: 'play none none reverse' 
+        }
+    })
+    gsap.from('#software',{
+        x:-100,
+        opacity:0,
+        duration:1.5,
+        ease:'power3.out',
 
-    scrollTrigger:{
-        trigger:'.title6',
-        start:'top 80%',
-        toggleActions: 'play none none reverse' 
-    }
-})
-gsap.from('#software',{
-    x:-100,
-    opacity:0,
-    duration:1.5,
-    ease:'power3.out',
+        scrollTrigger:{
+            trigger:'#software',
+            start:'top 80%',
+            toggleActions: 'play none none reverse' 
+        }
+    })
 
-    scrollTrigger:{
-        trigger:'#software',
-        start:'top 80%',
-        toggleActions: 'play none none reverse' 
-    }
-})
+    gsap.from('#softwar',{
+        x:-100,
+        opacity:0,
+        duration:1.5,
+        delay:0.1,
+        ease:'power3.out',
 
-gsap.from('#softwar',{
-    x:-100,
-    opacity:0,
-    duration:1.5,
-    delay:0.1,
-    ease:'power3.out',
+        scrollTrigger:{
+            trigger:'#software',
+            start:'top 80%',
+            toggleActions: 'play none none reverse' 
+        }
+    })
 
-    scrollTrigger:{
-        trigger:'#software',
-        start:'top 80%',
-        toggleActions: 'play none none reverse' 
-    }
-})
+    gsap.from('#softwa',{
+        x:-100,
+        opacity:0,
+        duration:1.5,
+        delay:0.2,
+        ease:'power3.out',
 
-gsap.from('#softwa',{
-    x:-100,
-    opacity:0,
-    duration:1.5,
-    delay:0.2,
-    ease:'power3.out',
+        scrollTrigger:{
+            trigger:'#software',
+            start:'top 80%',
+            toggleActions: 'play none none reverse' 
+        }
+    })
 
-    scrollTrigger:{
-        trigger:'#software',
-        start:'top 80%',
-        toggleActions: 'play none none reverse' 
-    }
-})
+    gsap.from('#softw',{
+        x:-100,
+        opacity:0,
+        duration:1.5,
+        delay:0.3,
+        ease:'power3.out',
 
-gsap.from('#softw',{
-    x:-100,
-    opacity:0,
-    duration:1.5,
-    delay:0.3,
-    ease:'power3.out',
+        scrollTrigger:{
+            trigger:'#software',
+            start:'top 80%',
+            toggleActions: 'play none none reverse' 
+        }
+    })
 
-    scrollTrigger:{
-        trigger:'#software',
-        start:'top 80%',
-        toggleActions: 'play none none reverse' 
-    }
-})
+    gsap.from('#soft',{
+        x:-100,
+        opacity:0,
+        duration:1.5,
+        delay:0.4,
+        ease:'power3.out',
 
-gsap.from('#soft',{
-    x:-100,
-    opacity:0,
-    duration:1.5,
-    delay:0.4,
-    ease:'power3.out',
+        scrollTrigger:{
+            trigger:'#softwar',
+            start:'top 80%',
+            toggleActions: 'play none none reverse' 
+        }
+    })
 
-    scrollTrigger:{
-        trigger:'#softwar',
-        start:'top 80%',
-        toggleActions: 'play none none reverse' 
-    }
-})
+    gsap.from('#sof',{
+        x:-100,
+        opacity:0,
+        duration:1.5,
+        delay:0.5,
+        ease:'power3.out',
 
-gsap.from('#sof',{
-    x:-100,
-    opacity:0,
-    duration:1.5,
-    delay:0.5,
-    ease:'power3.out',
+        scrollTrigger:{
+            trigger:'#softwar',
+            start:'top 80%',
+            toggleActions: 'play none none reverse' 
+        }
+    })
 
-    scrollTrigger:{
-        trigger:'#softwar',
-        start:'top 80%',
-        toggleActions: 'play none none reverse' 
-    }
-})
+    gsap.from('#fe',{
+        x:-100,
+        opacity:0,
+        duration:1.5,
+        delay:0.6,
+        ease:'power3.out',
 
-gsap.from('#fe',{
-    x:-100,
-    opacity:0,
-    duration:1.5,
-    delay:0.6,
-    ease:'power3.out',
+        scrollTrigger:{
+            trigger:'#softwar',
+            start:'top 80%',
+            toggleActions: 'play none none reverse' 
+        }
+    })
 
-    scrollTrigger:{
-        trigger:'#softwar',
-        start:'top 80%',
-        toggleActions: 'play none none reverse' 
-    }
-})
+    gsap.from('#feat',{
+        x:-100,
+        opacity:0,
+        duration:1.5,
+        delay:0.7,
+        ease:'power3.out',
 
-gsap.from('#feat',{
-    x:-100,
-    opacity:0,
-    duration:1.5,
-    delay:0.7,
-    ease:'power3.out',
+        scrollTrigger:{
+            trigger:'#softwar',
+            start:'top 80%',
+            toggleActions: 'play none none reverse' 
+        }
+    })
 
-    scrollTrigger:{
-        trigger:'#softwar',
-        start:'top 80%',
-        toggleActions: 'play none none reverse' 
-    }
-})
+    gsap.from('#featu',{
+        x:-100,
+        opacity:0,
+        duration:1.5,
+        delay:0.8,
+        ease:'power3.out',
 
-gsap.from('#featu',{
-    x:-100,
-    opacity:0,
-    duration:1.5,
-    delay:0.8,
-    ease:'power3.out',
+        scrollTrigger:{
+            trigger:'#softwar',
+            start:'top 80%',
+            toggleActions: 'play none none reverse' 
+        }
+    })
 
-    scrollTrigger:{
-        trigger:'#softwar',
-        start:'top 80%',
-        toggleActions: 'play none none reverse' 
-    }
-})
+    gsap.from('#featur',{
+        x:-100,
+        opacity:0,
+        duration:1.5,
+        delay:0.9,
+        ease:'power3.out',
 
-gsap.from('#featur',{
-    x:-100,
-    opacity:0,
-    duration:1.5,
-    delay:0.9,
-    ease:'power3.out',
+        scrollTrigger:{
+            trigger:'#softwar',
+            start:'top 80%',
+            toggleActions: 'play none none reverse' 
+        }
+    })
 
-    scrollTrigger:{
-        trigger:'#softwar',
-        start:'top 80%',
-        toggleActions: 'play none none reverse' 
-    }
-})
+    gsap.from('.table',{
+        x:100,
+        opacity:0,
+        duration:1.5,
+        ease:'power3.out',
 
-gsap.from('.table',{
-    x:100,
-    opacity:0,
-    duration:1.5,
-    ease:'power3.out',
+        scrollTrigger:{
+            trigger:'.table',
+            start:'top 80%',
+            toggleActions: 'play none none reverse' 
+        }
+    });
 
-    scrollTrigger:{
-        trigger:'.table',
-        start:'top 80%',
-        toggleActions: 'play none none reverse' 
-    }
-});
-
-// gsap.from('.card-content', {
-//         x: 100,
-//         opacity: 0,
-//         duration: 1.2,
-//         ease: 'power3.out',
-
-//         scrollTrigger: {
-//             trigger: '.card-content',
-//             start: 'top 70%',
-//             toggleActions: 'play none none reverse'
-//         }
-
-//     });
-
-//     gsap.from('#software', {
-//         x: -100,
-//         opacity: 0,
-//         duration: 1.2,
-//         ease: 'power3.out',
-
-//         scrollTrigger: {
-//             trigger: '.card-content',
-//             start: 'top 70%',
-//             toggleActions: 'play none none reverse'
-//         }
-
-//     });
-
-//     gsap.from('#design', {
-//         x: -100,
-//         opacity: 0,
-//         duration: 1.2,
-//         ease: 'power3.out',
-
-//         scrollTrigger: {
-//             trigger: '.card-content',
-//             start: 'top 70%',
-//             toggleActions: 'play none none reverse'
-//         }
-
-//     });
 
     gsap.from('.footer', {
         y: 100,
@@ -544,7 +491,7 @@ gsap.from('.table',{
 
         scrollTrigger: {
             trigger: '.footer',
-            start: 'top 70%',
+            start: 'top 90%',
             toggleActions: 'play none none reverse'
         }
 
