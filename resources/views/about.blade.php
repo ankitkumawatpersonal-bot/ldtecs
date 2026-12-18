@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- ABOUT PAGE -->
-<title>LDTECS | About Us</title>
-<meta name="description" content="Learn about LDTECS, a technology and engineering company delivering diamond detection technology, software development and innovative engineering solutions.">
-<link rel="canonical" href="https://ldtecs.com/about">
+    <title>LDTECS | About Us</title>
+    <meta name="description" content="Learn about LDTECS, a technology and engineering company delivering diamond detection technology, software development and innovative engineering solutions.">
+    <link rel="canonical" href="https://ldtecs.com/about">
 
     <link rel="icon" type="image/png" href="{{ asset('logo2.png') }}?v=15">
     <link rel="shortcut icon" href="{{ asset('logo2.png') }}?v=15">
@@ -376,15 +376,6 @@
             transition: 0.3s;
         }
 
-        /* .nano1, .lite1 {
-            padding: 0 20px;
-            border-left: 2px solid gray;
-        }
-
-        .product-popup a:hover{
-            background:#f1f7f7;
-            color:#a1e1eb;
-        } */
         .product-popup1 a:hover{
             background: #173237;
             color: #fff;
@@ -652,17 +643,7 @@
 
             position: relative;
 
-            /* transition:
-                transform 1.0s ease,
-                box-shadow 1.0s ease,
-                border-color 0.4s ease; */
         }
-
-        /* .product-card1:hover {
-            transform: translateY(-10px);
-            box-shadow:0 20px 45px rgba(0, 0, 0, 0.15);
-            border-color: #24a19c;
-        } */
 
         .product-card1:hover .product-image {
             transform: scale(1.10);
@@ -754,46 +735,8 @@
             font-weight:700;
         }
 
-
         /* =========================================
-        CARD HOVER
-        ========================================= */
-
-        /* .product-card:hover {
-
-            transform: translateY(-10px);
-
-            box-shadow:
-                0 20px 45px rgba(0, 0, 0, 0.15);
-
-            border-color: #24a19c;
-        } */
-
-
-        /* =========================================
-        IMAGE LINK
-        ========================================= */
-
-        /* .product-image-link {
-
-            width: 100%;
-            height: 390px;
-
-            display: flex;
-
-            align-items: center;
-            justify-content: center;
-
-            text-decoration: none;
-
-            overflow: hidden;
-
-            border-radius: 12px;
-        } */
-
-
-        /* =========================================
-        PRODUCT IMAGE
+            PRODUCT IMAGE
         ========================================= */
 
         .product-image {
@@ -815,20 +758,6 @@
                 filter 0.5s ease;
         }
         
-
-
-        /* =========================================
-        IMAGE HOVER ZOOM
-        ========================================= */
-
-        /* .product-card:hover .product-image {
-
-            transform: scale(1.10);
-
-            filter: brightness(1.03);
-        } */
-
-
         /* =========================================
         INDIVIDUAL IMAGE SIZE
         ========================================= */
@@ -860,11 +789,6 @@
             Page3
         ============================================*/
 
-        /* .page3{
-            width:100%;
-            min-height:80vh;
-        } */
-
         .product-image.soft1 {
             width:130%;
             max-width:130%;
@@ -878,28 +802,6 @@
         /* ============================================
             Page4
         ============================================*/
-
-        /* .page4{
-           width:100%;
-           min-height:70vh;
-           position: relative;
-        }
-
-        .vision-img{
-            width: 100%;
-            max-height: 40vh;
-            max-width: 100%;
-            position: relative;
-            top: 0;
-            left: 0;
-            
-            z-index: -1;
-        }
-
-        .our-content{
-            display:flex;
-            
-        } */
 
         .vision-mission {
             position: relative;
@@ -1031,7 +933,7 @@
 
 
         /* =========================================
-        MOBILE
+            MOBILE
         ========================================= */
 
         @media (max-width: 700px) {
@@ -1090,7 +992,7 @@
 
 
         /* =========================================
-        SMALL MOBILE
+            SMALL MOBILE
         ========================================= */
 
         @media (max-width: 450px) {
@@ -1170,15 +1072,6 @@
             padding: 0 20px;
             margin-bottom: 55px;
         }
-
-        /* .clients-label {
-            display: inline-block;
-            font-size: 13px;
-            font-weight: 600;
-            letter-spacing: 4px;
-            color: #24a19c;
-            margin-bottom: 15px;
-        } */
 
         .clients-heading h2 {
             font-size: clamp(35px, 4vw, 40px);

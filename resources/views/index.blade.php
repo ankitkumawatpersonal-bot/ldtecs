@@ -719,13 +719,13 @@
         }
 
         /* =================================
-                page3 & section services
+            page3 & section services
         ====================================*/
 
         .services-title {
             text-align: center;
             padding: 45px 20px 25px;
-            background: #f1fdf5;
+            background: #f1fdfb;
         }
 
         .services-title h1 {
@@ -2736,7 +2736,22 @@
             }
         }
 
-    </style>
+    
+
+        /* Fix desktop-site mode on phones: do not force the products section
+           to occupy 90% of the phone's unusually tall CSS viewport. */
+        .page2 {
+            min-height: auto !important;
+            height: auto !important;
+        }
+
+        @media (min-width: 701px) {
+            .page2 {
+                padding-bottom: 55px;
+            }
+        }
+
+</style>
 </head>
 <body>
     <div class="page1">
