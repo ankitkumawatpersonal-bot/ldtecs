@@ -843,7 +843,7 @@
 
         .technical {
             width:150%;
-            max-width:400px;
+            max-width:300px;
             max-height:500px;
             object-fit: contain; 
         }
@@ -916,7 +916,7 @@
             position: relative;
         } 
         .page6 table{
-            width:90%;
+            width:50%;
             table-layout:fixed;
             border-collapse:collapse;
         }
@@ -928,7 +928,7 @@
             overflow-wrap:anywhere;
         }
         .page6 .table{
-            width:80%;
+            width:50%;
             overflow-x:auto;
         }
         .title7{
@@ -1315,7 +1315,7 @@
                 width: 100%;
                 display: grid;
                 grid-template-columns: repeat(2, minmax(0, 1fr));
-                gap: 14px;
+                gap: 54px;
                 padding: 0;
                 margin-top: 20px;
                 align-items: stretch;
@@ -1361,7 +1361,7 @@
 
             .page1 .hero-image {
                 grid-template-columns: 1fr;
-                gap: 16px;
+                gap: 54px;
                 margin-top: 16px;
             }
 
@@ -2045,8 +2045,8 @@
         }
 
         .page6 table {
-            width: 100%;
-            max-width: 100%;
+            width: 70%;
+            max-width: 70%;
             margin-left: 0;
         }
 
@@ -2258,7 +2258,7 @@
             .page1 .hero-image {
                 display: grid;
                 grid-template-columns: repeat(2, minmax(0, 1fr));
-                gap: 14px;
+                gap: 54px;
                 margin-top: 20px;
                 padding: 0 14px;
             }
@@ -2453,10 +2453,10 @@
                 grid-template-columns: repeat(3, minmax(0, 1fr));
                 align-items: stretch;
                 justify-content: center;
-                gap: clamp(12px, 2vw, 24px);
-                width: min(100%, 1200px);
-                margin: 40px auto 0;
-                padding: 0 clamp(14px, 2vw, 24px);
+                gap: clamp(254px, 5vw, 104px);
+                width: min(100%, 1700px);
+                margin: 20px auto 0;
+                padding: 0 clamp(0px, 0vw, 14px);
             }
             .page1 .product-card {
                 width: 100%;
@@ -2481,7 +2481,7 @@
             .page1 .hero-image {
                 display: grid;
                 grid-template-columns: repeat(2, minmax(0, 1fr));
-                gap: 16px;
+                gap: 54px;
                 margin: 24px auto 0;
                 padding: 0 18px;
             }
@@ -2503,7 +2503,7 @@
                 display: grid;
                 grid-template-columns: minmax(0, 1fr);
                 width: 100%;
-                gap: 16px;
+                gap: 54px;
                 padding: 0 12px;
             }
             .page1 .product-card {
