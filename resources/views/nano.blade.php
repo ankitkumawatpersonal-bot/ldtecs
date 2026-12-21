@@ -3012,9 +3012,6 @@
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.0/ScrollTrigger.min.js"></script>
 
-    <script>
-        gsap.registerPlugin(ScrollTrigger);
-    </script>
 
     <script src="{{ secure_asset('script1.js') }}"></script>
 
