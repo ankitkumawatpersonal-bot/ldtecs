@@ -491,7 +491,7 @@ gsap.from('#source',{
 
         scrollTrigger: {
             trigger: '.footer',
-            start: 'top 90%',
+            start: 'top 100%',
             toggleActions: 'play none none reverse'
         }
 
