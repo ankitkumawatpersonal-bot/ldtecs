@@ -205,89 +205,89 @@ document.addEventListener('DOMContentLoaded', () => {
 
     });
 
-    gsap.from('.footer', {
-        y: 100,
-        opacity: 0,
-        duration: 1.2,
-        ease: 'power3.out',
+    // gsap.from('.footer', {
+    //     y: 100,
+    //     opacity: 0,
+    //     duration: 1.2,
+    //     ease: 'power3.out',
 
-        scrollTrigger: {
-            trigger: '.footer',
-            start: 'top 70%',
-            toggleActions: 'play none none reverse'
-        }
+    //     scrollTrigger: {
+    //         trigger: '.footer',
+    //         start: 'top 70%',
+    //         toggleActions: 'play none none reverse'
+    //     }
 
-    });
+    // });
 
-    gsap.from('.footer-cta', {
-        scale: 0,
-        opacity: 0,
-        duration: 1.2,
-        ease: "back.out(2)",
+    // gsap.from('.footer-cta', {
+    //     scale: 0,
+    //     opacity: 0,
+    //     duration: 1.2,
+    //     ease: "back.out(2)",
 
-        scrollTrigger: {
-            trigger: '.footer',
-            start: 'top 70%',
-            toggleActions: 'play none none reverse'
-        }
+    //     scrollTrigger: {
+    //         trigger: '.footer',
+    //         start: 'top 70%',
+    //         toggleActions: 'play none none reverse'
+    //     }
 
-    });
+    // });
 
-    gsap.from('#footer-column', {
-        x: 100,
-        opacity: 0,
-        duration: 1.2,
-        ease: 'power3.out',
+    // gsap.from('#footer-column', {
+    //     x: 100,
+    //     opacity: 0,
+    //     duration: 1.2,
+    //     ease: 'power3.out',
 
-        scrollTrigger: {
-            trigger: '.footer',
-            start: 'top 70%',
-            toggleActions: 'play none none reverse'
-        }
+    //     scrollTrigger: {
+    //         trigger: '.footer',
+    //         start: 'top 70%',
+    //         toggleActions: 'play none none reverse'
+    //     }
 
-    });
+    // });
 
-    gsap.from('#quick-links', {
-        y: 100,
-        opacity: 0,
-        duration: 1.2,
-        ease: 'power3.out',
+    // gsap.from('#quick-links', {
+    //     y: 100,
+    //     opacity: 0,
+    //     duration: 1.2,
+    //     ease: 'power3.out',
 
-        scrollTrigger: {
-            trigger: '.footer',
-            start: 'top 70%',
-            toggleActions: 'play none none reverse'
-        }
+    //     scrollTrigger: {
+    //         trigger: '.footer',
+    //         start: 'top 70%',
+    //         toggleActions: 'play none none reverse'
+    //     }
 
-    });
+    // });
 
-    gsap.from('#contect', {
-        x: 100,
-        opacity: 0,
-        duration: 1.2,
-        ease: 'power3.out',
+    // gsap.from('#contect', {
+    //     x: 100,
+    //     opacity: 0,
+    //     duration: 1.2,
+    //     ease: 'power3.out',
 
-        scrollTrigger: {
-            trigger: '.footer',
-            start: 'top 70%',
-            toggleActions: 'play none none reverse'
-        }
+    //     scrollTrigger: {
+    //         trigger: '.footer',
+    //         start: 'top 70%',
+    //         toggleActions: 'play none none reverse'
+    //     }
 
-    });
+    // });
 
-    gsap.from('.footer-bottom', {
-        y: 100,
-        opacity: 0,
-        duration: 1.2,
-        ease: 'power3.out',
+    // gsap.from('.footer-bottom', {
+    //     y: 100,
+    //     opacity: 0,
+    //     duration: 1.2,
+    //     ease: 'power3.out',
 
-        scrollTrigger: {
-            trigger: '.footer',
-            start: 'top 70%',
-            toggleActions: 'play none none reverse'
-        }
+    //     scrollTrigger: {
+    //         trigger: '.footer',
+    //         start: 'top 70%',
+    //         toggleActions: 'play none none reverse'
+    //     }
 
-    });
+    // });
 
 });
 
