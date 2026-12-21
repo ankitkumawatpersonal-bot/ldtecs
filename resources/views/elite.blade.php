@@ -2922,7 +2922,7 @@
         </div>
     </section>
 
-    <footer class="footer">
+    <footer class="footer" id="footer">
 
         <div class="footer-cta">
             <h1>Let's put our minds into motion,<br>

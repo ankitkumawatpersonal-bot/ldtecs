@@ -483,14 +483,14 @@ gsap.from('#source',{
     });
 
 
-    gsap.from('.footer', {
+    gsap.from('#footer', {
         y: 100,
         opacity: 0,
         duration: 1.2,
         ease: 'power3.out',
 
         scrollTrigger: {
-            trigger: '.footer',
+            trigger: '#footer',
             start: 'top 100%',
             toggleActions: 'play none none reverse'
         }
@@ -504,7 +504,7 @@ gsap.from('#source',{
         ease: "back.out(2)",
 
         scrollTrigger: {
-            trigger: '.footer',
+            trigger: '#footer',
             start: 'top 90%',
             toggleActions: 'play none none reverse'
         }
@@ -518,7 +518,7 @@ gsap.from('#source',{
         ease: 'power3.out',
 
         scrollTrigger: {
-            trigger: '.footer',
+            trigger: '#footer',
             start: 'top 90%',
             toggleActions: 'play none none reverse'
         }
@@ -546,7 +546,7 @@ gsap.from('#source',{
         ease: 'power3.out',
 
         scrollTrigger: {
-            trigger: '.footer',
+            trigger: '#footer',
             start: 'top 90%',
             toggleActions: 'play none none reverse'
         }
@@ -560,7 +560,7 @@ gsap.from('#source',{
         ease: 'power3.out',
 
         scrollTrigger: {
-            trigger: '.footer',
+            trigger: '#footer',
             start: 'top 90%',
             toggleActions: 'play none none reverse'
         }
