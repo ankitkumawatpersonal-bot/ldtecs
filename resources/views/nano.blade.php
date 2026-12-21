@@ -2599,6 +2599,22 @@
             }
         }
 
+    
+        /* Footer: keep all elements static, without hover or entrance animation. */
+        .footer,
+        .footer *,
+        .footer *::before,
+        .footer *::after {
+            animation: none !important;
+            transition: none !important;
+        }
+
+        .footer a:hover,
+        .footer button:hover,
+        .footer .social-icons a:hover {
+            transform: none !important;
+        }
+
     </style>
 </head>
 <body>
@@ -2996,11 +3012,11 @@
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.0/ScrollTrigger.min.js"></script>
 
-    <!-- <script>
+    <script>
         gsap.registerPlugin(ScrollTrigger);
     </script>
 
-    <script src="{{ secure_asset('script1.js') }}"></script> -->
+    <script src="{{ secure_asset('script1.js') }}"></script>
 
     <script>
         const toggle = document.getElementById('menuToggle');
