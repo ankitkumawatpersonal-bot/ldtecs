@@ -2429,8 +2429,8 @@
                 grid-template-columns: repeat(3, minmax(0, 1fr));
                 align-items: stretch;
                 justify-content: center;
-                gap: clamp(254px, 2vw, 24px);
-                width: min(100%, 1700px);
+                gap: clamp(100px, 2vw, 24px);
+                width: min(100%, 1600px);
                 margin: 40px auto 0;
                 padding: 0 clamp(14px, 2vw, 24px);
             }
