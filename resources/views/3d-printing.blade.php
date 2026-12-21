@@ -1601,6 +1601,38 @@
             }
         }
 
+        /* Fix desktop-site mode on phones: do not force the products section
+           to occupy 90% of the phone's unusually tall CSS viewport. */
+        .page1 {
+            min-height: auto !important;
+            height: auto !important;
+        }
+
+        .page2 {
+            min-height: auto !important;
+            height: auto !important;
+        }
+
+        @media (min-width: 701px) {
+            .page1 {
+                padding-bottom: 55px;
+            }
+
+            .page2 {
+                padding-bottom: 55px;
+            }
+
+        }
+
+        /* Slightly shift desktop navigation toward the right without changing
+           the logo position or the mobile menu layout. */
+        @media (min-width: 701px) {
+            .header .navbar {
+                gap: 50px;
+                margin-right: 55px !important;
+            }
+        }
+
     </style>
 </head>
 <body>
