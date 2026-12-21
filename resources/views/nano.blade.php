@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="viewport" content="width=1024, viewport-fit=cover, minimum-scale=0.5, maximum-scale=3, user-scalable=yes">
     <!-- NANO PAGE -->
 <title>LDTECS | CLASSIFIER Nano | Compact Diamond Detection</title>
 <meta name="description" content="Learn about the LDTECS CLASSIFIER Nano, a compact wireless diamond detection solution.">
@@ -2569,6 +2569,36 @@
             }
         }
 
+    
+
+        /* =========================================================
+           MOBILE DESKTOP VIEW
+           Keep the desktop layout on phones when the page is opened
+           in desktop-site mode. Do not alter the normal desktop CSS.
+        ========================================================= */
+        @media (max-device-width: 820px) {
+            .page6 .table {
+                width: 100%;
+                max-width: 100%;
+                overflow-x: auto;
+            }
+
+            .page6 table {
+                width: 100%;
+                min-width: 300px;
+                table-layout: fixed;
+            }
+
+            .page6 .feature {
+                align-items: flex-start;
+            }
+
+            .page6 .specifications,
+            .page6 .software {
+                min-width: 0;
+            }
+        }
+
     </style>
 </head>
 <body>
@@ -2966,11 +2996,11 @@
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.0/ScrollTrigger.min.js"></script>
 
-    <script>
+    <!-- <script>
         gsap.registerPlugin(ScrollTrigger);
     </script>
 
-    <script src="{{ secure_asset('script1.js') }}"></script>
+    <script src="{{ secure_asset('script1.js') }}"></script> -->
 
     <script>
         const toggle = document.getElementById('menuToggle');
