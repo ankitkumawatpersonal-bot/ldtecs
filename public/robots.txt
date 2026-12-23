@@ -1,4 +1,9 @@
 User-agent: *
 Allow: /
 
+Disallow: /admin/
+Disallow: /login
+Disallow: /register
+Disallow: /password/
+
 Sitemap: https://ldtecs.com/sitemap.xml
