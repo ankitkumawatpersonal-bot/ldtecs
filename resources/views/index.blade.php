@@ -6,8 +6,7 @@
 
         <!-- HOMEPAGE SEO: LDTECS -->
         <title>Diamond Detection Machines &amp; Technology Solutions | LDTECS</title>
-        <meta name="description" content="Discover LDTECS diamond detection machines, custom software development, AI and machine learning, data engineering, 3D printing and engineering services in Surat, India.">
-        <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+        <meta name="description" content="Discover LDTECS diamond detection machines, custom software, AI and machine learning, data engineering and 3D printing services in Surat, Gujarat, India.">        <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
         <meta name="author" content="LDTECS">
         <meta name="application-name" content="LDTECS">
         <meta name="theme-color" content="#173237">
@@ -21,18 +20,18 @@
         <meta property="og:locale" content="en_IN">
         <meta property="og:site_name" content="LDTECS">
         <meta property="og:title" content="Diamond Detection Machines &amp; Technology Solutions | LDTECS">
-        <meta property="og:description" content="Explore LDTECS diamond detection machines, software development, AI and machine learning, data engineering, 3D printing and engineering solutions in Surat, India.">
+        <meta property="og:description" content="Explore LDTECS diamond detection machines, custom software development, AI and machine learning, data engineering and 3D printing services in Surat, Gujarat, India.">
         <meta property="og:url" content="https://ldtecs.com/">
-        <meta property="og:image" content="https://ldtecs.com/background.png">
-        <meta property="og:image:secure_url" content="https://ldtecs.com/background.png">
+        <meta property="og:image" content="https://ldtecs.com/background.webp">
+        <meta property="og:image:secure_url" content="https://ldtecs.com/background.webp">
         <meta property="og:image:alt" content="LDTECS diamond detection machines and technology solutions">
         <meta property="og:image:type" content="image/png">
 
         <!-- X / TWITTER CARD -->
         <meta name="twitter:card" content="summary_large_image">
         <meta name="twitter:title" content="Diamond Detection Machines &amp; Technology Solutions | LDTECS">
-        <meta name="twitter:description" content="Diamond detection machines, custom software, AI, data engineering and 3D printing services by LDTECS in Surat, India.">
-        <meta name="twitter:image" content="https://ldtecs.com/background.png">
+        <meta name="twitter:description" content="Diamond detection machines, custom software, AI and machine learning, data engineering and 3D printing services by LDTECS in Surat, Gujarat.">
+        <meta name="twitter:image" content="https://ldtecs.com/background.webp">
         <meta name="twitter:image:alt" content="LDTECS diamond detection machines and technology solutions">
 
         <!-- FAVICON -->
@@ -57,8 +56,8 @@
               "logo": {
                 "@type": "ImageObject",
                 "@id": "https://ldtecs.com/#logo",
-                "url": "https://ldtecs.com/logo.png",
-                "contentUrl": "https://ldtecs.com/logo.png",
+                "url": "https://ldtecs.com/logo.webp",
+                "contentUrl": "https://ldtecs.com/logo.webp",
                 "caption": "LDTECS company logo"
               },
               "email": "info@ldtecs.com",
@@ -94,7 +93,7 @@
               "@id": "https://ldtecs.com/#webpage",
               "url": "https://ldtecs.com/",
               "name": "Diamond Detection Machines & Technology Solutions | LDTECS",
-              "description": "Discover LDTECS diamond detection machines, custom software development, AI and machine learning, data engineering, 3D printing and engineering services in Surat, India.",
+              "description": "Discover LDTECS diamond detection machines, custom software development, AI and machine learning, data engineering and 3D printing services in Surat, Gujarat, India.",
               "isPartOf": {
                 "@id": "https://ldtecs.com/#website"
               },
@@ -109,8 +108,8 @@
             {
               "@type": "ImageObject",
               "@id": "https://ldtecs.com/#primaryimage",
-              "url": "https://ldtecs.com/background.png",
-              "contentUrl": "https://ldtecs.com/background.png",
+              "url": "https://ldtecs.com/background.webp",
+              "contentUrl": "https://ldtecs.com/background.webp",
               "caption": "LDTECS technology and engineering solutions"
             },
             {
@@ -2870,10 +2869,10 @@
     </head>
     <body>
         <div class="page1">
-            <img class="hero-img" src="background.png" alt="" aria-hidden="true" fetchpriority="high" decoding="async">
+            <img class="hero-img" src="background.webp" alt="" aria-hidden="true" fetchpriority="high" decoding="async">
             <header class="header">
                 <div class="logo">
-                    <img class="img" src="logo.png" alt="LDTECS company logo" onerror="this.style.background='var(--text)'">
+                    <img class="img" src="logo.webp" alt="LDTECS company logo" onerror="this.style.background='var(--text)'">
                 </div>
 
                 <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false">
@@ -2952,7 +2951,7 @@
                 <div class="box1 product-card">
 
                     <a href="/elite" class="product-image-link">
-                        <img class="product-image elite" src="elite0.png" alt="LDTECS CLASSIFIER ELITE diamond detection machine" id="zoomImage" fetchpriority="high" decoding="async">
+                        <img class="product-image elite" src="elite0.webp" alt="LDTECS CLASSIFIER ELITE diamond detection machine" id="zoomImage" fetchpriority="high" decoding="async">
                     </a>
 
                     <div class="diem">
@@ -2970,7 +2969,7 @@
                 <div class="box1 product-card">
 
                     <a href="/lite" class="product-image-link">
-                        <img class="product-image lite" src="lite1.png" alt="LDTECS CLASSIFIER LITE diamond testing machine" id="zoomLite" loading="lazy" decoding="async">
+                        <img class="product-image lite" src="lite1.webp" alt="LDTECS CLASSIFIER LITE diamond testing machine" id="zoomLite" loading="lazy" decoding="async">
                     </a>
 
                     <div class="diem">
@@ -2988,7 +2987,7 @@
                 <div class="box1 product-card">
 
                     <a href="/nano" class="product-image-link">
-                        <img class="product-image nano" src="nano5.png" alt="LDTECS CLASSIFIER NANO compact diamond detector" id="zoomNano" loading="lazy" decoding="async">
+                        <img class="product-image nano" src="nano5.webp" alt="LDTECS CLASSIFIER NANO compact diamond detector" id="zoomNano" loading="lazy" decoding="async">
                     </a>
 
                     <div class="diem">
@@ -3072,7 +3071,7 @@
 
                 <!-- AI & Machine Learning -->
                 <div class="service-card software-card">
-                    <img loading="lazy" decoding="async" src="ai.png" alt="Artificial intelligence and machine learning solutions by LDTECS" class="service-image software-image">
+                    <img loading="lazy" decoding="async" src="ai.webp" alt="Artificial intelligence and machine learning solutions by LDTECS" class="service-image software-image">
 
                     <div class="card-content">
                         <h3>AI & Machine Learning Solution</h3>
@@ -3094,7 +3093,7 @@
 
                 <!-- Data Engineering &amp; Analytics Solutions -->
                 <div class="service-card software-card">
-                    <img loading="lazy" decoding="async" src="data.png" alt="Data engineering and analytics solutions by LDTECS" class="service-image software-image">
+                    <img loading="lazy" decoding="async" src="data.webp" alt="Data engineering and analytics solutions by LDTECS" class="service-image software-image">
 
                     <div class="card-content">
                         <h3>Data Engineering &amp; Analytics Solutions</h3>
@@ -3130,7 +3129,7 @@
 
                 <!-- 3D Printing -->
                 <div class="service-card design-card">
-                    <img loading="lazy" decoding="async" src="3d image.png" alt="3D printing and rapid prototyping services by LDTECS" class="service-image design-image">
+                    <img loading="lazy" decoding="async" src="3d image.webp" alt="3D printing and rapid prototyping services by LDTECS" class="service-image design-image">
 
                     <div class="card-content">
                         <h3>3D Printing</h3>

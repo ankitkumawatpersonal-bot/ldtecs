@@ -3,9 +3,6 @@
         <loc>https://ldtecs.com/</loc>
     </url>
     <url>
-        <loc>https://ldtecs.com/about</loc>
-    </url>
-    <url>
         <loc>https://ldtecs.com/elite</loc>
     </url>
     <url>
@@ -15,7 +12,13 @@
         <loc>https://ldtecs.com/nano</loc>
     </url>
     <url>
+    <loc>https://ldtecs.com/software-development</loc>
+    </url>
+    <url>
         <loc>https://ldtecs.com/machine-learning</loc>
+    </url>
+    <url>
+        <loc>https://ldtecs.com/data-engineering</loc>
     </url>
     <url>
         <loc>https://ldtecs.com/3d-printing</loc>
@@ -26,7 +29,7 @@
     <url>
         <loc>https://ldtecs.com/r&amp;d-services</loc>
     </url>
-    <url>
-    <loc>https://ldtecs.com/software-development</loc>
+        <url>
+        <loc>https://ldtecs.com/about</loc>
     </url>
 </urlset>

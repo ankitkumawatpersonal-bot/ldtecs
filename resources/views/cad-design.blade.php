@@ -1778,7 +1778,7 @@
     <header class="header">
         <div class="logo">
             <img class="hero-img" src="header.png" alt="back">
-            <img class="img" src="logo.png" alt="logo" onerror="this.style.background='var(--text)'">
+            <img class="img" src="logo.webp" alt="logo" onerror="this.style.background='var(--text)'">
         </div>
         <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-controls="navbar" aria-expanded="false">
             <span></span>

@@ -4,9 +4,39 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=1024, viewport-fit=cover, minimum-scale=0.5, maximum-scale=3, user-scalable=yes">
     <!-- NANO PAGE -->
-<title>LDTECS | CLASSIFIER Nano | Compact Diamond Detection</title>
-<meta name="description" content="Learn about the LDTECS CLASSIFIER Nano, a compact wireless diamond detection solution.">
+<title>CLASSIFIER Nano Wireless Diamond Detector | LDTECS</title>
+<meta name="description" content="Discover the LDTECS CLASSIFIER Nano, a compact wireless diamond detector for screening CVD, HPHT and simulant diamonds. Get results in 20–30 seconds per tray.">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://ldtecs.com/nano">
+
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="LDTECS">
+<meta property="og:title" content="CLASSIFIER Nano Wireless Diamond Detector | LDTECS">
+<meta property="og:description" content="A compact, wireless diamond screening solution for CVD, HPHT and simulant diamonds, with results in 20–30 seconds per tray.">
+<meta property="og:url" content="https://ldtecs.com/nano">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="CLASSIFIER Nano Wireless Diamond Detector | LDTECS">
+<meta name="twitter:description" content="Explore the compact wireless CLASSIFIER Nano by LDTECS for lab-grown diamond and simulant screening.">
+
+<script type="application/ld+json">
+{
+  "@@context": "https://schema.org",
+  "@type": "Product",
+  "name": "LDTECS CLASSIFIER Nano",
+  "description": "A compact, wireless lab-grown diamond screening solution designed to detect synthetic diamonds including CVD and HPHT, and simulants such as Cubic Zirconia and treated diamonds. Supports loose diamonds and jewellery items, with screening results in 20–30 seconds per tray.",
+  "brand": {
+    "@type": "Brand",
+    "name": "LDTECS"
+  },
+  "manufacturer": {
+    "@type": "Organization",
+    "name": "LDTECS",
+    "url": "https://ldtecs.com/"
+  },
+  "category": "Diamond detection and screening machine",
+  "url": "https://ldtecs.com/nano"
+}
+</script>
 
     <link rel="icon" type="image/png" href="{{ asset('logo2.png') }}?v=15">
     <link rel="shortcut icon" href="{{ asset('logo2.png') }}?v=15">
@@ -2622,7 +2652,7 @@
     <header class="header">
         <div class="logo">
             <img class="hero-img" src="header.png" alt="back">
-            <img class="img" src="logo.png" alt="logo" onerror="this.style.background='var(--text)'">
+            <img class="img" src="logo.webp" alt="logo" onerror="this.style.background='var(--text)'">
         </div>
         <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-controls="navbar" aria-expanded="false">
             <span></span>

@@ -2855,7 +2855,7 @@
         <header class="header">
             <div class="logo">
                 <img class="hero-img" src="header.png" alt="LDTECS technology company banner">
-                <img class="img" src="logo.png" alt="LDTECS company logo" onerror="this.style.background='var(--text)'">
+                <img class="img" src="logo.webp" alt="LDTECS company logo" onerror="this.style.background='var(--text)'">
             </div>
 
             <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false">

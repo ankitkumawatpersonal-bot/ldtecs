@@ -4,9 +4,110 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <!-- ELITE PAGE -->
-<title>LDTECS | CLASSIFIER Elite | Diamond Detection Machine</title>
-<meta name="description" content="Discover the LDTECS CLASSIFIER Elite diamond detection machine, designed for advanced diamond classification and detection applications.">
+<title>CLASSIFIER ELITE Diamond Detection Machine | LDTECS</title>
+<meta name="description" content="Explore the LDTECS CLASSIFIER ELITE AI-powered diamond detection machine for screening CVD, HPHT and simulant diamonds in 25–40 seconds.">
 <link rel="canonical" href="https://ldtecs.com/elite">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="LDTECS">
+<meta name="keywords" content="diamond detection machine, lab grown diamond detector, CVD diamond detection, HPHT diamond detection, synthetic diamond screening machine, diamond testing machine, AI diamond detection, CLASSIFIER ELITE">
+<meta name="theme-color" content="#24A19C">
+
+<!-- Open Graph -->
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="LDTECS">
+<meta property="og:title" content="CLASSIFIER ELITE Diamond Detection Machine | LDTECS">
+<meta property="og:description" content="AI-powered screening of CVD, HPHT and simulant diamonds with the LDTECS CLASSIFIER ELITE. Get screening results in 25–40 seconds.">
+<meta property="og:url" content="https://ldtecs.com/elite">
+<meta property="og:image" content="https://ldtecs.com/machine.png">
+<meta property="og:image:alt" content="LDTECS CLASSIFIER ELITE diamond detection machine">
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CLASSIFIER ELITE Diamond Detection Machine | LDTECS">
+<meta name="twitter:description" content="AI-powered CVD, HPHT and simulant diamond screening with LDTECS CLASSIFIER ELITE.">
+<meta name="twitter:image" content="https://ldtecs.com/machine.png">
+
+<!-- Product and breadcrumb structured data -->
+<script type="application/ld+json">
+{
+  "@@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Product",
+      "@id": "https://ldtecs.com/elite#product",
+      "name": "LDTECS CLASSIFIER ELITE Diamond Detection Machine",
+      "description": "AI-powered lab-grown diamond screening machine designed to identify synthetic diamonds including CVD and HPHT, as well as simulants such as Cubic Zirconia and Moissanite. The stated screening time is 25–40 seconds.",
+      "image": [
+        "https://ldtecs.com/machine.png",
+        "https://ldtecs.com/elite03.png",
+        "https://ldtecs.com/elite01.png",
+        "https://ldtecs.com/Elite.jpeg"
+      ],
+      "brand": {
+        "@type": "Brand",
+        "name": "LDTECS"
+      },
+      "manufacturer": {
+        "@type": "Organization",
+        "name": "LDTECS",
+        "url": "https://ldtecs.com/"
+      },
+      "category": "Diamond detection and screening equipment",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Screening time",
+          "value": "25–40 seconds"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Stated synthetic diamond detection accuracy",
+          "value": "98%"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Stated simulant detection accuracy",
+          "value": "70%"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Supported synthetic diamond types",
+          "value": "CVD and HPHT"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Connectivity",
+          "value": "USB and Wi-Fi"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://ldtecs.com/elite#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://ldtecs.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Products",
+          "item": "https://ldtecs.com/product"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "CLASSIFIER ELITE",
+          "item": "https://ldtecs.com/elite"
+        }
+      ]
+    }
+  ]
+}
+</script>
 
     <link rel="icon" type="image/png" href="{{ asset('logo2.png') }}?v=15">
     <link rel="shortcut icon" href="{{ asset('logo2.png') }}?v=15">
@@ -2566,8 +2667,8 @@
     
     <header class="header">
         <div class="logo">
-            <img class="hero-img" src="header.png" alt="back">
-            <img class="img" src="logo.png" alt="logo" onerror="this.style.background='var(--text)'">
+            <img class="hero-img" src="header.png" alt="">
+            <img class="img" src="logo.webp" alt="LDTECS company logo" onerror="this.style.background='var(--text)'">
         </div>
 
         <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-controls="navbar" aria-expanded="false">
@@ -2636,13 +2737,13 @@
         <section class="hero1">
             <div class="hero-image"> 
                 <div class="product-card">
-                    <img class="product-image elite0" src="machine.png" alt="Classifier elite">     
+                    <img class="product-image elite0" src="machine.png" alt="LDTECS CLASSIFIER ELITE diamond detection machine">     
                 </div>
                 <div class="product-card">
-                    <img class="product-image elite2" src="elite03.png" alt="Classifier elite">
+                    <img class="product-image elite2" src="elite03.png" alt="LDTECS CLASSIFIER ELITE diamond detection machine">
                 </div>
                 <div class="product-card">
-                    <img class="product-image elite3" src="elite01.png" alt="Classifier elite">
+                    <img class="product-image elite3" src="elite01.png" alt="LDTECS CLASSIFIER ELITE diamond detection machine">
                 </div>
             </div>     
         </section>
@@ -2654,7 +2755,7 @@
         </div>
         <div class="box1">
             <div class="product-card1">
-                <img class="product-image elite1" src="Elite.jpeg" alt="Classifier elite" id="elite1">
+                <img class="product-image elite1" src="Elite.jpeg" alt="LDTECS CLASSIFIER ELITE diamond detection machine" id="elite1">
             </div>
             <div class="CLassifier">
                 <p id="p">Classifier is a next-generation lab- grown diamond screening solution designed to 
@@ -2676,43 +2777,43 @@
             </div>
             <div class="all">
                 <div class="product-card2">
-                    <img class="product-image loose" src="loose.png" alt="Loose" id="loose">
+                    <img class="product-image loose" src="loose.png" alt="Loose diamond screening capability of CLASSIFIER ELITE" id="loose">
                     <h4>Loose & Mounted </h3>
                 </div>
                 <div class="product-card2">
-                    <img class="product-image shape" src="all.png" alt="All-Shapes" id="all-shapes">
+                    <img class="product-image shape" src="all.png" alt="Diamond shapes supported by CLASSIFIER ELITE" id="all-shapes">
                     <h4> All Shapes </h4>
                 </div>
                 <div class="product-card2">
-                    <img class="product-image loose" src="rough1.png" alt="Rough" id="rough">
+                    <img class="product-image loose" src="rough1.png" alt="Rough and polished diamond screening" id="rough">
                     <h4>Rough & Polished </h4>
                 </div>
             </div>
             <div class="all">
                 <div class="product-card3">
-                    <img class="product-image search" src="detects.png" alt="search" id="search">
+                    <img class="product-image search" src="detects.png" alt="CLASSIFIER ELITE diamond detection feature" id="search">
                     <p>Detects </p>
                     <h4> CVD/HPHT & Treated </h4>
                 </div>
                 <div class="product-card3">
-                    <img class="product-image search" src="accuracy1.png" alt="search" id="search">
+                    <img class="product-image search" src="accuracy1.png" alt="CLASSIFIER ELITE diamond detection feature" id="search">
                     <p>Accuracy </p>
                     <h3> +98% </h3>
                 </div>
             </div>
             <div class="all">
                 <div class="product-card4">
-                    <img class="product-image size" src="size.png" alt="Loose" id="loose">
+                    <img class="product-image size" src="size.png" alt="Loose diamond screening capability of CLASSIFIER ELITE" id="loose">
                     <p>Size </p>
                     <h4> 0.001 Cts and larger </h4>
                 </div>
                 <div class="product-card4">
-                    <img class="product-image size" src="color.png" alt="All-Shapes" id="all-shapes">
+                    <img class="product-image size" src="color.png" alt="Diamond shapes supported by CLASSIFIER ELITE" id="all-shapes">
                     <p> Colors </p>
                     <h4> D to K </h4>
                 </div>
                 <div class="product-card4">
-                    <img class="product-image size" src="time.png" alt="Rough" id="rough">
+                    <img class="product-image size" src="time.png" alt="Rough and polished diamond screening" id="rough">
                     <p> Sccannig Time </p>
                     <h4> 25 - 40 Seconds </h4>
                 </div>
@@ -2772,28 +2873,28 @@
             </div>
             <div class="alll">
                 <div class="product-car">
-                    <img class="product-image trye" src="Diamond Tray1.png" alt="Diamond Try" id="tray">
+                    <img class="product-image trye" src="Diamond Tray1.png" alt="CLASSIFIER ELITE diamond tray" id="tray">
                     <div class="scan">
                         <h3> Diamond Tray </h3>
                         <p>220 X 200 mm </p>
                     </div>
                 </div>
                 <div class="product-card5">
-                    <img class="product-image try" src="Bangle Tray.png" alt="Diamond Try" id="tray">
+                    <img class="product-image try" src="Bangle Tray.png" alt="CLASSIFIER ELITE bangle tray" id="tray">
                     <div class="scan">
                         <h3> Bangle Tray </h3>
                         <!-- <p> Scanning Area <br>200 X 180 mm </p> -->
                     </div>
                 </div>
                 <div class="product-card5">
-                    <img class="product-image tray" src="Ring Tray1.png" alt="Diamond Try" id="tray">
+                    <img class="product-image tray" src="Ring Tray1.png" alt="CLASSIFIER ELITE ring tray" id="tray">
                     <div class="scan">
                         <h3> Ring Tray </h3>
                         <!-- <p> Scanning Area <br>200 X 180 mm </p> -->
                     </div>
                 </div>
                 <div class="product-card5">
-                    <img class="product-image tary" src="Necklace Tray2.png" alt="Diamond Try" id="tray">
+                    <img class="product-image tary" src="Necklace Tray2.png" alt="CLASSIFIER ELITE necklace tray" id="tray">
                     <div class="scan">
                         <h3> Necklace Tray </h3>
                         <!-- <p> Scanning Area <br>200 X 220 mm </p> -->
@@ -2802,19 +2903,19 @@
             </div>
             <div class="holder">
                 <div class="product-card6">
-                    <img class="product-image try" src="big holder.png" alt="Diamond Try" id="holder">
+                    <img class="product-image try" src="big holder.png" alt="CLASSIFIER ELITE big bangles holder" id="holder">
                     <div class="scan1">
                         <h4> Big Bangles holder </h4>
                     </div>
                 </div>
                 <div class="product-card6">
-                    <img class="product-image try" src="holder1.png" alt="Diamond Try" id="holder">
+                    <img class="product-image try" src="holder1.png" alt="CLASSIFIER ELITE bracelet holder" id="holder">
                     <div class="scan1">
                         <h4> Bracelet Holder </h4>
                     </div>
                 </div>
                 <div class="product-card6">
-                    <img class="product-image try" src="ring holder.png" alt="Diamond Try" id="holder">
+                    <img class="product-image try" src="ring holder.png" alt="CLASSIFIER ELITE ring holder" id="holder">
                     <div class="scan1">
                         <h4> Ring Holder </h4>
                     </div>
@@ -2822,25 +2923,25 @@
             </div>
             <div class="display">
                 <div class="product-card6">
-                    <img class="product-image try" src="display1.png" alt="Diamond Try" id="display">
+                    <img class="product-image try" src="display1.png" alt="CLASSIFIER ELITE display" id="display">
                     <div class="scan2">
                         <h4> Display </h4>
                     </div>
                 </div>
                 <div class="product-card6">
-                    <img class="product-image try" src="keyboard&mouse.png" alt="Diamond Try" id="display">
+                    <img class="product-image try" src="keyboard&mouse.png" alt="CLASSIFIER ELITE wireless keyboard and mouse" id="display">
                     <div class="scan2">
                         <h4> Wireless Keyboard & Mouse </h4>
                     </div>
                 </div>
                 <div class="product-card6">
-                    <img class="product-image try" src="adapter.png" alt="Diamond Try" id="display">
+                    <img class="product-image try" src="adapter.png" alt="CLASSIFIER ELITE adapter and power supply" id="display">
                     <div class="scan2">
                         <h4> Adapter & Power Supply </h4>
                     </div>
                 </div>
                 <div class="product-card6">
-                    <img class="product-image try" src="bag.png" alt="Diamond Try" id="display">
+                    <img class="product-image try" src="bag.png" alt="CLASSIFIER ELITE packaging bag" id="display">
                     <div class="scan2">
                         <h4> Packaging bag </h4>
                     </div>
